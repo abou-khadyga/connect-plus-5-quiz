@@ -215,6 +215,19 @@ h2.sec{color:#5e0f1e;font-size:20px}
 .lbunit{font-size:11.5px;color:#8a99a8;font-weight:600}
 .lbcur{text-align:center;font-size:12.5px;color:#7d1a2b;margin:2px 0 4px;font-weight:700}
 .lbsel{width:100%;margin:14px 0 6px;padding:13px 14px;border-radius:14px;border:1.5px solid #e9dccd;background:#fdfaf4;font:inherit;font-size:14.5px;font-weight:800;color:#5e0f1e;text-align:center;text-align-last:center;box-shadow:0 2px 10px rgba(91,33,182,.07)}
+.rev{margin-top:16px;background:#fffdf7;border:1px solid #e8dcc6;border-radius:16px;padding:14px}
+.revhead{font-weight:800;color:#5e0f1e;font-size:17px;margin-bottom:4px}
+.revsub{font-size:12.5px;color:#7a5f66;margin-bottom:10px}
+.revrow{border-top:1px dashed #e6dcc9;padding:10px 0}
+.revrow:first-of-type{border-top:none}
+.revq{font-size:13.5px;font-weight:700;color:#2b1b1f;direction:ltr;text-align:left;margin-bottom:6px}
+.revline{display:flex;gap:8px;align-items:flex-start;font-size:13px;margin:3px 0;direction:ltr;text-align:left}
+.revline .kbad,.revline .kgood{flex:0 0 auto;font-size:11px;font-weight:800;padding:2px 7px;border-radius:8px}
+.revline .kbad{background:#fde8e8;color:#a02121}
+.revline .kgood{background:#e7f6ec;color:#1d7a3f}
+.revline .vbad{color:#a02121}
+.revline .vgood{color:#1d7a3f;font-weight:700}
+.revmark{font-size:11.5px;color:#8a6b72;margin-top:4px}
 .lbzero{text-align:center;padding:26px 16px 8px}
 .lbzeroicon{width:74px;height:74px;margin:0 auto 12px;border-radius:50%;display:flex;align-items:center;justify-content:center;
   font-size:34px;color:#d9a43a;background:linear-gradient(135deg,#f5f3ff,#ede9fe);border:2px solid #ddd6fe}
@@ -315,44 +328,25 @@ const EXAMS = [
     "ar": "استمع وأجب عن الأسئلة",
     "en": "Listen and answer the questions",
     "marks": 4,
-    "script": "The Amazon rainforest is a very important ecosystem. Animals eat fruits to survive. Birds and animals help the trees as they take seeds to other parts of the forest and new trees grow. It's important to protect our forests as animals live in them.",
     "items": [
      {
       "q": "What ecosystem does the text discuss?",
-      "ans": "The Amazon rainforest.",
-      "alts": [
-       "the amazon rainforest",
-       "amazon rainforest",
-       "the rainforest"
-      ]
+      "e": "GFJUSRcbLFoGUHQGTEMXXEMCVAJDXxdABgNBRQ8VWl5BSm5JWVEdEgIdVBFCV1hAAhlbDUJLHUEXUhlJTFQZSAweFRlMUBZUDAJQGFkbVBAXGFBLX1gRXAUfRw5eTVpvHg=="
      },
      {
       "q": "What do the animals eat to survive in this ecosystem?",
-      "ans": "They eat fruits to survive.",
-      "alts": [
-       "fruits",
-       "fruit",
-       "they eat fruit"
-      ]
+      "e": "GFJUSRcbLFoGCRUOTE1YVBEFXB9eGQxdQwNAGVtQDldNUhlJQRtCaUEWRx5ETQsQT1JTGVhQDBBPUkEDSEBYVwIEFQ1fTBFGQS1I"
      },
      {
       "q": "How do animals and birds help the trees?",
-      "ans": "They take seeds to other parts of the forest and new trees grow.",
-      "alts": [
-       "they take seeds to other parts of the forest",
-       "by taking seeds to other parts of the forest",
-       "take seeds"
-      ]
+      "e": "GFJUSRcbLFoGCRUfTFIdEhAVUA9eGQxdQx9BA0hLWEICAkEYDVYeEhcYUEtLVgpXEAQVCkNdWFwGBxUfX1wdQUMXRwRaF1oeQRwXUXYbDFoGCRUfTFIdEhAVUA9eGQxdQx9BA0hLWEICAkEYDVYeEhcYUEtLVgpXEAQXRw9bARIXEV4CQ15YQQYVURgNTRcSDARdDl8ZCFMRBEZLQl9YRgsVFQ1CSx1BF1IZSVlYE1dDA1AOSUpabx4="
      },
      {
       "q": "Why is it important to protect our forests?",
-      "ans": "Because animals live in them.",
-      "alts": [
-       "animals live in them",
-       "because animals live in the forests"
-      ]
+      "e": "GFJUSRcbOlcAEUAYSBkZXAodVAdeGRRbFRUVAkMZDFoGHRtJARsUEFkrFwpDUBVTDwMVB0RPHRIKHhUfRVwVEE9SVw5OWA1BBlBUBURUGV4QUFkCW1xYWw1QQQNIGR5dERVGH14bJU8="
      }
-    ]
+    ],
+    "se": "GFJBSRcbLFoGUHQGTEMXXEMCVAJDXxdABgNBS0RKWFNDBlAZVBkRXxMfRx9MVwwSBhNaGFRKDFcOXhUqQ1AVUw8DFQ5MTVhUEQVcH14ZDF1DA0AZW1AOV01QdwJfXQsSAh5RS0xXEV8CHEZLRVwUQkMEXQ4NTQpXBgMVCl4ZDFoGCRUfTFIdEhAVUA9eGQxdQx9BA0hLWEICAkEYDVYeEhcYUEtLVgpXEAQVCkNdWFwGBxUfX1wdQUMXRwRaF1h7F1dGS0RUCF0RBFQFWRkMXUMARwRZXBtGQx9AGQ1fF0AGA0EYDVgLEgIeXAZMVQsSDxlDDg1QFhIXGFAGAxsF"
    },
    {
     "t": "box",
@@ -369,19 +363,19 @@ const EXAMS = [
     "items": [
      {
       "n": 1,
-      "ans": "cycling"
+      "e": "GFJUSRcbG0sAHFwFShsF"
      },
      {
       "n": 2,
-      "ans": "forces"
+      "e": "GFJUSRcbHl0RE1AYD0Q="
      },
      {
       "n": 3,
-      "ans": "science"
+      "e": "GFJUSRcbC1EKFVsISBsF"
      },
      {
       "n": 4,
-      "ans": "pedals"
+      "e": "GFJUSRcbCFcHEVkYD0Q="
      }
     ]
    },
@@ -400,7 +394,7 @@ const EXAMS = [
        "planet",
        "star"
       ],
-      "ans": 2
+      "e": "GFJUSRcLBQ=="
      },
      {
       "q": "Living without ................. makes people and things float.",
@@ -410,7 +404,7 @@ const EXAMS = [
        "internet",
        "radio"
       ],
-      "ans": 0
+      "e": "GFJUSRcJBQ=="
      }
     ]
    },
@@ -423,28 +417,15 @@ const EXAMS = [
     "items": [
      {
       "q": "What does William want to be?",
-      "ans": "He wants to be an astronaut.",
-      "alts": [
-       "an astronaut",
-       "astronaut"
-      ]
+      "e": "GFJUSRcbMFdDB1QFWUpYRgxQVw4NWBYSAgNBGUJXGUcXXhdHD1VaCDhSVAUNWAtGER9bClhNWh5BEUYfX1YWUxYEFzZQ"
      },
      {
       "q": "Why is it important to study other planets?",
-      "ans": "Because it helps us understand our own planet.",
-      "alts": [
-       "it helps us understand our own planet",
-       "to understand our own planet"
-      ]
+      "e": "GFJUSRcbOlcAEUAYSBkRRkMYUAddSlhHEFBABUlcCkEXEVsPDVYNQEMfQgUNSRRTDRVBRQ8VWl5BSm5JRE1YWgYcRRgNTAsSFh5RDl9KDFMNFBUEWEtYXRQeFRtBWBZXF1IZSVlWWEcNFFAZXk0ZXAdQWh5fGRdFDVBFB0xXHUZBLUg="
      },
      {
       "q": "Why do people float in the International Space Station?",
-      "ans": "Because there is no gravity there.",
-      "alts": [
-       "because there is no gravity",
-       "there is no gravity",
-       "living without gravity"
-      ]
+      "e": "GFJUSRcbOlcAEUAYSBkMWgYCUEtESlhcDFBSGUxPEUYaUEEDSEsdHEFcFwcPAyMQARVWClhKHRIXGFAZSBkRQUMeWktKSxlECgRMSQEbDFoGAlBLREpYXAxQUhlMTxFGGlIZSUFQDlsNFxUcRE0QXRYEFQxfWA5bFwkXNlA="
      }
     ]
    },
@@ -456,11 +437,11 @@ const EXAMS = [
     "items": [
      {
       "q": "The acacia trees grow in hot, dry places.",
-      "ans": "T"
+      "e": "GFJUSRcbLBAe"
      },
      {
       "q": "Subira taught Jubari how to sleep.",
-      "ans": "F"
+      "e": "GFJUSRcbPhAe"
      }
     ]
    },
@@ -477,7 +458,7 @@ const EXAMS = [
        "poet",
        "personification"
       ],
-      "ans": 2
+      "e": "GFJUSRcLBQ=="
      },
      {
       "q": "A [poem - poet - poetry] is the person who writes the poem.",
@@ -486,7 +467,7 @@ const EXAMS = [
        "poet",
        "poetry"
       ],
-      "ans": 1
+      "e": "GFJUSRcIBQ=="
      },
      {
       "q": "If the pattern is different, the poem doesn't have a [regular - short - long] rhyming scheme.",
@@ -495,7 +476,7 @@ const EXAMS = [
        "short",
        "long"
       ],
-      "ans": 0
+      "e": "GFJUSRcJBQ=="
      }
     ]
    },
@@ -513,7 +494,7 @@ const EXAMS = [
        "which",
        "when"
       ],
-      "ans": 1
+      "e": "GFJUSRcIBQ=="
      },
      {
       "q": "Tarek is very strong, ................. he can't pick up that bag.",
@@ -523,7 +504,7 @@ const EXAMS = [
        "or",
        "but"
       ],
-      "ans": 3
+      "e": "GFJUSRcKBQ=="
      },
      {
       "q": "Noha ................. met a famous scientist.",
@@ -533,7 +514,7 @@ const EXAMS = [
        "is",
        "are"
       ],
-      "ans": 1
+      "e": "GFJUSRcIBQ=="
      },
      {
       "q": "He ................. eat unhealthy food yesterday.",
@@ -543,7 +524,7 @@ const EXAMS = [
        "doesn't",
        "isn't"
       ],
-      "ans": 0
+      "e": "GFJUSRcJBQ=="
      }
     ]
    },
@@ -563,7 +544,7 @@ const EXAMS = [
        "heart",
        "?"
       ],
-      "ans": "How often does your heart beat ?"
+      "e": "GFJUSRcbMF0UUFoNWVwWEgcfUBgNQBdHEVBdDkxLDBIBFVQfDQZaTw=="
      },
      {
       "words": [
@@ -575,7 +556,7 @@ const EXAMS = [
        "and",
        "."
       ],
-      "ans": "Fish and animals are living things ."
+      "e": "GFJUSRcbPlsQGBUKQ11YUw0ZWApBSlhTERUVB0RPEVwEUEEDRFcfQUNeFxY="
      }
     ]
    },
@@ -612,42 +593,25 @@ const EXAMS = [
     "ar": "استمع وأجب عن الأسئلة",
     "en": "Listen and answer the questions",
     "marks": 4,
-    "script": "Metals were highly valuable in Ancient Egypt. Gold, which was found in rivers and mines, was used to craft beautiful jewelry. Copper is a metal that is easy to bend, so it was perfect for making tools, knives, and cooking pots.",
     "items": [
      {
       "q": "What were valuable in Ancient Egypt?",
-      "ans": "Metals were highly valuable in Ancient Egypt.",
-      "alts": [
-       "metals",
-       "metals were valuable"
-      ]
+      "e": "GFJUSRcbNVcXEVkYDU4dQAZQXQJKURRLQwZUB1hYGl4GUFwFDXgWUQoVWx8NfB9LEwQbSQEbFBBZKxcGSE0ZXhBSGUlAXAxTDwMVHEhLHRIVEVkeTFsUV0EtSA=="
      },
      {
       "q": "Where can we find gold?",
-      "ans": "In rivers and mines.",
-      "alts": [
-       "rivers and mines",
-       "gold was found in rivers and mines"
-      ]
+      "e": "GFJUSRcbMVxDAlwdSEsLEgIeUUtAUBZXEF4XRw9VWgg4UkcCW1wKQUMRWw8NVBFcBgMXRw9eF14HUEIKXhkeXRYeUUtEV1hACgZQGV4ZGVwHUFgCQ1wLED4N"
      },
      {
       "q": "What was gold used to?",
-      "ans": "It was used to craft beautiful jewelry.",
-      "alts": [
-       "to craft beautiful jewelry",
-       "crafting beautiful jewelry",
-       "jewelry"
-      ]
+      "e": "GFJUSRcbMUZDB1QYDUwLVwdQQQQNWgpTBQQVCUhYDUYKFkAHDVMdRQYcRxIDG1QQD1IPMA9NFxIAAlQNWRkaVwIFQQJLTBQSCRVCDkFLARBPUlYZTF8MWw0XFQlIWA1GChZABw1THUUGHEcSDxVaWAYHUAdfQFpvHg=="
      },
      {
       "q": "Which metal is easy to bend?",
-      "ans": "Copper is easy to bend.",
-      "alts": [
-       "copper",
-       "copper is"
-      ]
+      "e": "GFJUSRcbO10TAFAZDVALEgYRRhINTRcSARVbDwMbVBAPUg8wD1oXQhMVR0kBGxtdEwBQGQ1QCxA+DQ=="
      }
-    ]
+    ],
+    "se": "GFJBSRcbNVcXEVkYDU4dQAZQXQJKURRLQwZUB1hYGl4GUFwFDXgWUQoVWx8NfB9LEwQbS2pWFFZPUEIDRFoQEhQRRktLVg1cB1BcBQ1LEUQGAkZLTFccEg4ZWw5eFVhFAgMVHl5cHBIXHxUIX1geRkMSUApYTRFUFhwVAUhOHV4RCRtLblYIQgYCFQJeGRkSDhVBCkEZDFoCBBUCXhkdUxAJFR9CGRpXDRQZS15WWFsXUEIKXhkIVxEWUAhZGR5dEVBYCkZQFlVDBFoEQUpUEggeXB1ISlQSAh5RS05WF1kKHlJLXVYMQU1SSA=="
    },
    {
     "t": "box",
@@ -664,19 +628,19 @@ const EXAMS = [
     "items": [
      {
       "n": 1,
-      "ans": "largest"
+      "e": "GFJUSRcbFFMRF1AYWRsF"
      },
      {
       "n": 2,
-      "ans": "dunes"
+      "e": "GFJUSRcbHEcNFUZJUA=="
      },
      {
       "n": 3,
-      "ans": "dry"
+      "e": "GFJUSRcbHEAaUkg="
      },
      {
       "n": 4,
-      "ans": "thousands"
+      "e": "GFJUSRcbDFoMBUYKQ10LEB4="
      }
     ]
    },
@@ -695,7 +659,7 @@ const EXAMS = [
        "Australia",
        "Africa"
       ],
-      "ans": 1
+      "e": "GFJUSRcIBQ=="
      },
      {
       "q": "Deforestation releases ................. which has bad results around the world.",
@@ -705,7 +669,7 @@ const EXAMS = [
        "carbon",
        "lava"
       ],
-      "ans": 2
+      "e": "GFJUSRcLBQ=="
      }
     ]
    },
@@ -718,28 +682,15 @@ const EXAMS = [
     "items": [
      {
       "q": "What is the world's largest tropical rainforest?",
-      "ans": "The Amazon Rainforest.",
-      "alts": [
-       "the amazon rainforest",
-       "amazon rainforest"
-      ]
+      "e": "GFJUSRcbLFoGUHQGTEMXXEMiVAJDXxdABgNBRQ8VWl5BSm5JWVEdEgIdVBFCV1hAAhlbDUJLHUEXUhlJTFQZSAweFRlMUBZUDAJQGFkbJU8="
      },
      {
       "q": "How does the Amazon Rainforest get its life?",
-      "ans": "It gets its life from the Amazon River.",
-      "alts": [
-       "from the amazon river",
-       "the amazon river"
-      ]
+      "e": "GFJUSRcbMUZDF1AfXhkRRhBQWQJLXFhUER9YS1lRHRIiHVQRQldYYAoGUBkDG1QQD1IPMA9fCl0OUEEDSBkZXwIKWgUNSxFEBgIXRw9NEFdDEVgKV1YWEhEZQw5fGyVP"
      },
      {
       "q": "How does the Amazon Rainforest affect the health of the planet?",
-      "ans": "It helps the local and global climate.",
-      "alts": [
-       "it helps the local and global climate",
-       "by helping the local and global climate",
-       "the rainforests help the local and global climate"
-      ]
+      "e": "GFJUSRcbMUZDGFAHXUpYRgsVFQdCWhleQxFbDw1eFF0BEVlLTlURXwIEUEUPFVpeQUpuSURNWFoGHEUYDU0QV0McWghMVVhTDRQVDEFWGlMPUFYHRFQZRgZSGUlPQFhaBhxFAkNeWEYLFRUHQloZXkMRWw8NXhRdARFZS05VEV8CBFBJARsMWgZQRwpEVx5dERVGH14ZEFcPABUfRVxYXgwTVAcNWBZWQxdZBE9YFBIAHFwGTE0dED4N"
      }
     ]
    },
@@ -751,11 +702,11 @@ const EXAMS = [
     "items": [
      {
       "q": "Acacia trees don't need gazelles.",
-      "ans": "F"
+      "e": "GFJUSRcbPhAe"
      },
      {
       "q": "The mangrove forest was too salty for Jubari.",
-      "ans": "T"
+      "e": "GFJUSRcbLBAe"
      }
     ]
    },
@@ -772,7 +723,7 @@ const EXAMS = [
        "numbers",
        "pictures"
       ],
-      "ans": 0
+      "e": "GFJUSRcJBQ=="
      },
      {
       "q": "The word \"bed\" [sings - rhymes - reads] with the word \"head\".",
@@ -781,7 +732,7 @@ const EXAMS = [
        "rhymes",
        "reads"
       ],
-      "ans": 1
+      "e": "GFJUSRcIBQ=="
      },
      {
       "q": "The word [rhyme - metaphor - personification] means that words have the same ending sound.",
@@ -790,7 +741,7 @@ const EXAMS = [
        "metaphor",
        "personification"
       ],
-      "ans": 0
+      "e": "GFJUSRcJBQ=="
      }
     ]
    },
@@ -808,7 +759,7 @@ const EXAMS = [
        "must",
        "is"
       ],
-      "ans": 2
+      "e": "GFJUSRcLBQ=="
      },
      {
       "q": "We ................. finished our homework yet.",
@@ -818,7 +769,7 @@ const EXAMS = [
        "haven't",
        "hasn't"
       ],
-      "ans": 2
+      "e": "GFJUSRcLBQ=="
      },
      {
       "q": "If my grandpa ................. younger, he would play tennis with me.",
@@ -828,7 +779,7 @@ const EXAMS = [
        "be",
        "has been"
       ],
-      "ans": 1
+      "e": "GFJUSRcIBQ=="
      },
      {
       "q": "Ali was at school, ................. he?",
@@ -838,7 +789,7 @@ const EXAMS = [
        "weren't",
        "aren't"
       ],
-      "ans": 1
+      "e": "GFJUSRcIBQ=="
      }
     ]
    },
@@ -859,7 +810,7 @@ const EXAMS = [
        "live",
        "?"
       ],
-      "ans": "Do plants and animals live in the desert ?"
+      "e": "GFJUSRcbPF1DAFkKQ00LEgIeUUtMVxFfAhxGS0FQDldDGVtLWVEdEgcVRg5fTVgNQQ0="
      },
      {
       "words": [
@@ -871,7 +822,7 @@ const EXAMS = [
        "in",
        "."
       ],
-      "ans": "The natural world is beautiful in Africa ."
+      "e": "GFJUSRcbLFoGUFsKWUwKUw9QQgRfVRwSCgMVCUhYDUYKFkAHDVAWEiIWRwJOWFgcQQ0="
      }
     ]
    },
@@ -909,43 +860,25 @@ const EXAMS = [
     "ar": "استمع وأجب عن الأسئلة",
     "en": "Listen and answer the questions",
     "marks": 4,
-    "script": "I'm Nada. I'm in primary five. I like cooking and painting. My brother Ahmed is in primary four this year. He likes to play football with his friends. Our cousin Hany likes studying. His favorite subject is English.",
     "items": [
      {
       "q": "What does Nada like?",
-      "ans": "She likes cooking and painting.",
-      "alts": [
-       "cooking and painting",
-       "she likes cooking and painting"
-      ]
+      "e": "GFJUSRcbK1oGUFkCRlwLEgAfWgBEVx8SAh5RS11YEVwXGVsMAxtUEA9SDzAPWhddCBlbDA1YFlZDAFQCQ00RXARSGUleUR0SDxleDl4ZG10MG1wFShkZXAdQRQpEVwxbDRcXNlA="
      },
      {
       "q": "What grade is Ahmed in this year?",
-      "ans": "He is in primary four this year.",
-      "alts": [
-       "primary four",
-       "four",
-       "he is in primary four"
-      ]
+      "e": "GFJUSRcbMFdDGUZLRFdYQhEZWApfQFhUDAVHS1lREUFDCVAKXxdaHkEcF1F2GwhACh1UGVQZHl0WAhdHD18XRxFSGUlFXFhbEFBcBQ1JClsOEUcSDV8XRxFSaBY="
      },
      {
       "q": "What does Ahmed like to do?",
-      "ans": "He likes to play football with his friends.",
-      "alts": [
-       "play football",
-       "he likes to play football",
-       "playing football"
-      ]
+      "e": "GFJUSRcbMFdDHFwASEpYRgxQRQdMQFhUDB9BCUxVFBIUGUEDDVERQUMWRwJIVxxBTVIZSUEbQmlBAFkKVBkeXQwEVwpBVVoeQRhQS0FQE1cQUEEEDUkUUxpQUwRCTRpTDxwXRw9JFFMaGVsMDV8XXRcSVAdBGyVP"
      },
      {
       "q": "What is Hany's favorite subject?",
-      "ans": "His favorite subject is English.",
-      "alts": [
-       "english",
-       "his favorite subject is english"
-      ]
+      "e": "GFJUSRcbMFsQUFMKW1YKWxcVFRhYWxJXAAQVAl4ZPVwEHFwYRRdaHkEcF1F2Gx1cBBxcGEUbVBALGUZLS1gOXREZQQ4NSg1QCRVWHw1QCxIGHlIHREoQED4N"
      }
-    ]
+    ],
+    "se": "GFJBSRcbMRUOUHsKSVhWEipXWEtEV1hCERlYCl9AWFQKBlBFDXBYXgobUEtOVhdZCh5SS0xXHBITEVwFWVAWVU1QeBINWwpdFxhQGQ14EF8GFBUCXhkRXEMARwJAWApLQxZaHl8ZDFoKAxUSSFgKHEM4UEtBUBNXEFBBBA1JFFMaUFMEQk0aUw8cFRxETRASCxlGS0tLEVcNFEZFDXYNQEMTWh5eUBYSKxFbEg1VEVkGAxUYWUwcSwoeUkUNcRFBQxZUHUJLEUYGUEYeT1MdURdQXBgNfBZVDxlGAwMbBQ=="
    },
    {
     "t": "box",
@@ -962,19 +895,19 @@ const EXAMS = [
     "items": [
      {
       "n": 1,
-      "ans": "nutrients"
+      "e": "GFJUSRcbFkcXAlwOQ00LEB4="
      },
      {
       "n": 2,
-      "ans": "roots"
+      "e": "GFJUSRcbCl0MBEZJUA=="
      },
      {
       "n": 3,
-      "ans": "contains"
+      "e": "GFJUSRcbG10NBFQCQ0paTw=="
      },
      {
       "n": 4,
-      "ans": "bodies"
+      "e": "GFJUSRcbGl0HGVAYD0Q="
      }
     ]
    },
@@ -993,7 +926,7 @@ const EXAMS = [
        "every week",
        "every month"
       ],
-      "ans": 1
+      "e": "GFJUSRcIBQ=="
      },
      {
       "q": "The weather in Egypt is ................. .",
@@ -1003,7 +936,7 @@ const EXAMS = [
        "warm",
        "stormy"
       ],
-      "ans": 2
+      "e": "GFJUSRcLBQ=="
      }
     ]
    },
@@ -1016,28 +949,15 @@ const EXAMS = [
     "items": [
      {
       "q": "Where do tourists stay?",
-      "ans": "They stay in hotels.",
-      "alts": [
-       "in hotels",
-       "hotels"
-      ]
+      "e": "GFJUSRcbLFoGCRUYWVgBEgoeFQNCTR1eEF4XRw9VWgg4UlwFDVEXRgYcRkkBGxBdFxVZGA9kBQ=="
      },
      {
       "q": "What can they do in Cairo?",
-      "ans": "They can visit the Egyptian Museum.",
-      "alts": [
-       "visit the egyptian museum",
-       "the egyptian museum"
-      ]
+      "e": "GFJUSRcbLFoGCRUITFdYRAoDXB8NTRBXQzVSEl1NEVMNUHgeXlwNX01SGUlBG0JpQQZcGERNWEYLFRUOSkAIRgoRW0tATAtXFh0XRw9NEFdDFVISXU0RUw1QWB5eXA1fQS1I"
      },
      {
       "q": "Why do tourists usually come to Egypt in winter?",
-      "ans": "To enjoy the warm weather.",
-      "alts": [
-       "to enjoy the warm weather",
-       "enjoy the warm weather",
-       "because the weather is warm"
-      ]
+      "e": "GFJUSRcbLF1DFVsBQkBYRgsVFRxMSxUSFBVUH0VcChxBXBcHDwMjEBcfFQ5DUxdLQwRdDg1OGUAOUEIOTE0QVxFSGUlIVxJdGlBBA0gZD1MRHRUcSFgMWgYCF0cPWx1RAgVGDg1NEFdDB1AKWVEdQEMZRktaWApfQS1I"
      }
     ]
    },
@@ -1049,11 +969,11 @@ const EXAMS = [
     "items": [
      {
       "q": "Jubari could drink the sea water.",
-      "ans": "F"
+      "e": "GFJUSRcbPhAe"
      },
      {
       "q": "Gazelles' favorite food is acacia trees.",
-      "ans": "F"
+      "e": "GFJUSRcbPhAe"
      }
     ]
    },
@@ -1070,7 +990,7 @@ const EXAMS = [
        "Trembling",
        "Bowing"
       ],
-      "ans": 1
+      "e": "GFJUSRcIBQ=="
      },
      {
       "q": "The words \"you\" and [heads - through - I] rhyme.",
@@ -1079,7 +999,7 @@ const EXAMS = [
        "through",
        "I"
       ],
-      "ans": 1
+      "e": "GFJUSRcIBQ=="
      },
      {
       "q": "A regular rhyming scheme has the [new - same - different] pattern in all of the poem.",
@@ -1088,7 +1008,7 @@ const EXAMS = [
        "same",
        "different"
       ],
-      "ans": 1
+      "e": "GFJUSRcIBQ=="
      }
     ]
    },
@@ -1106,7 +1026,7 @@ const EXAMS = [
        "which",
        "where"
       ],
-      "ans": 2
+      "e": "GFJUSRcLBQ=="
      },
      {
       "q": "Have you ever ................. to France?",
@@ -1116,7 +1036,7 @@ const EXAMS = [
        "traveling",
        "travels"
       ],
-      "ans": 1
+      "e": "GFJUSRcIBQ=="
      },
      {
       "q": "Sara said that she ................. doing her homework.",
@@ -1126,7 +1046,7 @@ const EXAMS = [
        "was",
        "has"
       ],
-      "ans": 2
+      "e": "GFJUSRcLBQ=="
      },
      {
       "q": "Mahmoud is very clever, ................. ?",
@@ -1136,7 +1056,7 @@ const EXAMS = [
        "is Mahmoud",
        "isn't Mahmoud"
       ],
-      "ans": 1
+      "e": "GFJUSRcIBQ=="
      }
     ]
    },
@@ -1157,7 +1077,7 @@ const EXAMS = [
        "in",
        "."
       ],
-      "ans": "An oasis is a place in the desert with water ."
+      "e": "GFJUSRcbOVxDH1QYREpYWxBQVEtdVRlRBlBcBQ1NEFdDFFAYSEsMEhQZQQMNThlGBgIVRQ9E"
      },
      {
       "words": [
@@ -1169,7 +1089,7 @@ const EXAMS = [
        "is",
        "."
       ],
-      "ans": "Odor is the smell of something ."
+      "e": "GFJUSRcbN1YMAhUCXhkMWgZQRgZIVRQSDBYVGEJUHUYLGVsMDRdaTw=="
      }
     ]
    },
@@ -1206,44 +1126,25 @@ const EXAMS = [
     "ar": "استمع وأجب عن الأسئلة",
     "en": "Listen and answer the questions",
     "marks": 4,
-    "script": "Today is Heba's birthday. Her dad got tickets to Luxor for her. Heba felt very happy. They arrived in Luxor at 7 in the morning. They saw museums and temples.",
     "items": [
      {
       "q": "What did Heba's father get for her?",
-      "ans": "He got tickets to Luxor for her.",
-      "alts": [
-       "tickets to luxor",
-       "tickets",
-       "he got tickets to luxor"
-      ]
+      "e": "GFJUSRcbMFdDF1ofDU0RUQgVQRgNTRcSLwVNBF8ZHl0RUF0OXxdaHkEcF1F2GwxbABtQH14ZDF1DHEATQktaHkEEXAhGXAxBQVwXA0gZH10XUEECTlIdRhBQQQQNVQ1KDAIXNlA="
      },
      {
       "q": "How did Heba feel?",
-      "ans": "She felt very happy.",
-      "alts": [
-       "happy",
-       "she felt happy",
-       "very happy"
-      ]
+      "e": "GFJUSRcbK1oGUFMOQU1YRAYCTEtFWAhCGl4XRw9VWgg4Ul0KXUkBEE9SRgNIGR5XDwQVA0xJCEtBXBcdSEsBEgsRRRtUGyVP"
      },
      {
       "q": "When did they arrive in Luxor?",
-      "ans": "At 7 in the morning.",
-      "alts": [
-       "at seven in the morning",
-       "7 in the morning",
-       "seven in the morning"
-      ]
+      "e": "GFJUSRcbOUZDRxUCQxkMWgZQWARfVxFcBF4XRw9VWgg4UlQfDUodRAYeFQJDGQxaBlBYBF9XEVwEUhlJGhkRXEMEXQ4NVBdADRlbDA8VWkEGBlAFDVAWEhcYUEtAVgpcCh5SSXBE"
      },
      {
       "q": "What did they see?",
-      "ans": "They saw museums and temples.",
-      "alts": [
-       "museums and temples",
-       "they saw museums and temples"
-      ]
+      "e": "GFJUSRcbLFoGCRUYTE5YXxYDUB5ASlhTDRQVH0hUCF4GAxtJARsUEFkrFwZYSh1HDgMVCkNdWEYGHUUHSEpaHkEEXQ5UGQtTFFBYHl5cDV8QUFQFSRkMVw4AWQ5eGyVP"
      }
-    ]
+    ],
+    "se": "GFJBSRcbLF0HEUxLREpYegYSVExeGRpbEQRdD0xAVhIrFUdLSVgcEgQfQUtZUBtZBgRGS1lWWH4WCFoZDV8XQEMYUBkDGTBXAREVDUhVDBIVFUcSDVEZQhMJG0t5UR1LQxFHGURPHVZDGVtLYUwAXRFQVB8NDlhbDVBBA0gZFV0RHlwFShdYZgsVTEteWA8SDgVGDlhUCxICHlFLWVwVQg8VRkUPRA=="
    },
    {
     "t": "box",
@@ -1260,19 +1161,19 @@ const EXAMS = [
     "items": [
      {
       "n": 1,
-      "ans": "mangrove"
+      "e": "GFJUSRcbFVMNF0cEW1xaTw=="
      },
      {
       "n": 2,
-      "ans": "salt"
+      "e": "GFJUSRcbC1MPBBcW"
      },
      {
       "n": 3,
-      "ans": "roots"
+      "e": "GFJUSRcbCl0MBEZJUA=="
      },
      {
       "n": 4,
-      "ans": "oxygen"
+      "e": "GFJUSRcbF0oaF1AFD0Q="
      }
     ]
    },
@@ -1291,7 +1192,7 @@ const EXAMS = [
        "ancient Egypt's resources",
        "the pyramids"
       ],
-      "ans": 2
+      "e": "GFJUSRcLBQ=="
      },
      {
       "q": "The word \"rich\" has the same meaning as \".................\".",
@@ -1301,7 +1202,7 @@ const EXAMS = [
        "poor",
        "valuable"
       ],
-      "ans": 3
+      "e": "GFJUSRcKBQ=="
      }
     ]
    },
@@ -1314,30 +1215,15 @@ const EXAMS = [
     "items": [
      {
       "q": "What did people use flax for?",
-      "ans": "They used it to make linen for clothes and strong rope.",
-      "alts": [
-       "to make linen for clothes and strong rope",
-       "to make linen and rope",
-       "linen for clothes and strong rope"
-      ]
+      "e": "GFJUSRcbLFoGCRUeXlwcEgoEFR9CGRVTCBUVB0RXHVxDFloZDVoUXRcYUBgNWBZWQwNBGUJXHxIRH0UOAxtUEA9SDzAPTRcSDhFeDg1VEVwGHhUNQktYUQ8fQQNISlhTDRQVGFlLF1wEUEcEXVxaHkEEWktAWBNXQxxcBUhXWFMNFBUZQkkdEE9SWQJDXBYSBR9HS05VF0YLFUZLTFccEhAERwRDXlhADABQSXBE"
      },
      {
       "q": "Why was salt an important resource?",
-      "ans": "People used it to keep food fresh, in medicine, and for trade with other countries.",
-      "alts": [
-       "to keep food fresh, in medicine, and for trade",
-       "to keep food fresh",
-       "it kept food fresh"
-      ]
+      "e": "GFJUSRcbKFcMAFkODUwLVwdQXB8NTRcSCBVQGw1fF10HUFMZSEoQHkMZW0tAXBxbABlbDgEZGVwHUFMEXxkMQAIUUEtaUAxaQx9BA0hLWFEMBVsfX1AdQU1SGUlBG0JpQQRaS0ZcHUJDFloESRkeQAYDXUcNUBYSDhVRAk5QFldPUFQFSRkeXRFQQRlMXR0QT1JBBA1SHVcTUFMEQl1YVBEVRgMPFVpbF1BeDl1NWFQMH1FLS0sdQQtSaBY="
      },
      {
       "q": "Why was Ancient Egypt very successful?",
-      "ans": "Because of its rich natural resources.",
-      "alts": [
-       "because of its rich natural resources",
-       "its rich natural resources",
-       "rich natural resources"
-      ]
+      "e": "GFJUSRcbOlcAEUAYSBkXVEMZQRgNSxFRC1BbCllMClMPUEcOXlYNQAAVRkUPFVpeQUpuSU9cG1MWA1BLQl9YWxcDFRlEWhASDRFBHl9YFBIRFUYEWEsbVxBSGUlETQsSERlWAw1XGUYWAlQHDUsdQQwFRwhISloeQQJcCEUZFlMXBUcKQRkKVxAfQBlOXAsQPg0="
      }
     ]
    },
@@ -1349,11 +1235,11 @@ const EXAMS = [
     "items": [
      {
       "q": "Jubari was very brave.",
-      "ans": "T"
+      "e": "GFJUSRcbLBAe"
      },
      {
       "q": "Jubari and the crocodile became friends.",
-      "ans": "F"
+      "e": "GFJUSRcbPhAe"
      }
     ]
    },
@@ -1370,7 +1256,7 @@ const EXAMS = [
        "wind",
        "by"
       ],
-      "ans": 2
+      "e": "GFJUSRcLBQ=="
      },
      {
       "q": "The poet uses personification when the trees [bow down - grow tall - have leaves].",
@@ -1379,7 +1265,7 @@ const EXAMS = [
        "grow tall",
        "have leaves"
       ],
-      "ans": 0
+      "e": "GFJUSRcJBQ=="
      },
      {
       "q": "The words \"slow\" and \"go\" [rhyme - repeat - stop].",
@@ -1388,7 +1274,7 @@ const EXAMS = [
        "repeat",
        "stop"
       ],
-      "ans": 0
+      "e": "GFJUSRcJBQ=="
      }
     ]
    },
@@ -1406,7 +1292,7 @@ const EXAMS = [
        "said",
        "tells"
       ],
-      "ans": 1
+      "e": "GFJUSRcIBQ=="
      },
      {
       "q": "He works in Giza ................. he likes living.",
@@ -1416,7 +1302,7 @@ const EXAMS = [
        "where",
        "that"
       ],
-      "ans": 2
+      "e": "GFJUSRcLBQ=="
      },
      {
       "q": "She likes quiet places, ................. ?",
@@ -1426,7 +1312,7 @@ const EXAMS = [
        "was she",
        "doesn't she"
       ],
-      "ans": 3
+      "e": "GFJUSRcKBQ=="
      },
      {
       "q": "If I were you, I ................. French next year.",
@@ -1436,7 +1322,7 @@ const EXAMS = [
        "would learn",
        "learned"
       ],
-      "ans": 2
+      "e": "GFJUSRcLBQ=="
      }
     ]
    },
@@ -1456,7 +1342,7 @@ const EXAMS = [
        "was",
        "."
       ],
-      "ans": "Captain Nemo was a brilliant scientist ."
+      "e": "GFJUSRcbO1MTBFQCQxk2Vw4fFRxMSlhTQxJHAkFVEVMNBBUYTlAdXBcZRh8NF1pP"
      },
      {
       "words": [
@@ -1467,7 +1353,7 @@ const EXAMS = [
        "farther",
        "?"
       ],
-      "ans": "Which airplane will fly farther ?"
+      "e": "GFJUSRcbL1oKE11LTFAKQg8RWw4NThFeD1BTB1QZHlMRBF0OXxlHEB4="
      }
     ]
    },
@@ -1504,44 +1390,25 @@ const EXAMS = [
     "ar": "استمع وأجب عن الأسئلة",
     "en": "Listen and answer the questions",
     "marks": 4,
-    "script": "Mazen loves sports very much. His sister, Dina, plays volleyball for her school team. Mazen's mom and dad like to stay healthy. His mom walks to work and his dad rides his bike.",
     "items": [
      {
       "q": "What does Mazen love?",
-      "ans": "He loves sports very much.",
-      "alts": [
-       "sports",
-       "he loves sports"
-      ]
+      "e": "GFJUSRcbMFdDHFodSEpYQRMfRx9eGQ5XEQkVBlhaEBxBXBcHDwMjEBAAWhlZSloeQRhQS0FWDlcQUEYbQksMQUEtSA=="
      },
      {
       "q": "What sport does Mazen's sister play?",
-      "ans": "She plays volleyball.",
-      "alts": [
-       "volleyball",
-       "she plays volleyball"
-      ]
+      "e": "GFJUSRcbK1oGUEUHTEALEhUfWQdIQBpTDxwbSQEbFBBZKxcdQlUUVxoSVAdBG1QQEBhQS11VGUsQUEMEQVUdSwERWQcPZAU="
      },
      {
       "q": "How does Mazen's mom stay healthy?",
-      "ans": "She walks to work.",
-      "alts": [
-       "she walks to work",
-       "by walking to work",
-       "walking to work"
-      ]
+      "e": "GFJUSRcbK1oGUEIKQVILEhcfFRxCSxMcQVwXBw8DIxAQGFBLWlgUWRBQQQQNThdACFIZSU9AWEUCHF4CQ15YRgxQQgRfUloeQQdUB0ZQFlVDBFpLWlYKWUEtSA=="
      },
      {
       "q": "What does Mazen's dad ride?",
-      "ans": "He rides his bike.",
-      "alts": [
-       "his bike",
-       "a bike",
-       "bike",
-       "he rides his bike"
-      ]
+      "e": "GFJUSRcbMFdDAlwPSEpYWgoDFQlEUh0cQVwXBw8DIxALGUZLT1ATV0FcFwoNWxFZBlIZSU9QE1dBXBcDSBkKWwcVRktFUAsSARleDg9kBQ=="
      }
-    ]
+    ],
+    "se": "GFJBSRcbNVMZFVtLQVYOVxBQRhtCSwxBQwZQGVQZFUcAGBtLZVALEhAZRh9IS1QSJxlbCgEZCF4CCUZLW1YUXgYJVwpBVVhUDAIVA0hLWEEAGFoEQRkMVwIdG0tgWAJXDVdGS0BWFRICHlFLSVgcEg8ZXg4NTRcSEARUEg1RHVMPBF0SAxkwWxBQWARAGQ9TDxtGS1lWWEUMAl5LTFccEgsZRktJWBwSERlRDl4ZEFsQUFcCRlxWEB4="
    },
    {
     "t": "box",
@@ -1558,19 +1425,19 @@ const EXAMS = [
     "items": [
      {
       "n": 1,
-      "ans": "located"
+      "e": "GFJUSRcbFF0AEUEOSRsF"
      },
      {
       "n": 2,
-      "ans": "crater"
+      "e": "GFJUSRcbG0ACBFAZD0Q="
      },
      {
       "n": 3,
-      "ans": "hot"
+      "e": "GFJUSRcbEF0XUkg="
      },
      {
       "n": 4,
-      "ans": "dunes"
+      "e": "GFJUSRcbHEcNFUZJUA=="
      }
     ]
    },
@@ -1589,7 +1456,7 @@ const EXAMS = [
        "museum",
        "monuments"
       ],
-      "ans": 0
+      "e": "GFJUSRcJBQ=="
      },
      {
       "q": "People used ................. plant to make baskets and sandals.",
@@ -1599,7 +1466,7 @@ const EXAMS = [
        "papyrus",
        "cotton"
       ],
-      "ans": 2
+      "e": "GFJUSRcLBQ=="
      }
     ]
    },
@@ -1612,30 +1479,15 @@ const EXAMS = [
     "items": [
      {
       "q": "Why was honey very important?",
-      "ans": "It was very important for helping with problems with the skin or eyes.",
-      "alts": [
-       "for helping with problems with the skin or eyes",
-       "it helped with problems with the skin or eyes",
-       "to make medicine"
-      ]
+      "e": "GFJUSRcbMUZDB1QYDU8dQBpQXAZdVgpGAh5BS0tWChILFVkbRFcfEhQZQQMNSQpdARxQBl4ZD1sXGBUfRVxYQQgZW0tCS1hXGhVGRQ8VWl5BSm5JS1YKEgsVWRtEVx8SFBlBAw1JCl0BHFAGXhkPWxcYFR9FXFhBCBlbS0JLWFcaFUZJARsRRkMYUAddXBwSFBlBAw1JCl0BHFAGXhkPWxcYFR9FXFhBCBlbS0JLWFcaFUZJARsMXUMdVABIGRVXBxlWAkNcWm8e"
      },
      {
       "q": "Why wasn't wood easy to find in Ancient Egypt?",
-      "ans": "Because there weren't many forests.",
-      "alts": [
-       "there weren't many forests",
-       "because there were not many forests",
-       "there were no forests"
-      ]
+      "e": "GFJUSRcbOlcAEUAYSBkMWgYCUEtaXApXDVdBS0BYFktDFloZSEoMQU1SGUlBG0JpQQRdDl9cWEUGAlAFCk1YXwIeTEtLVgpXEARGSQEbGlcAEUAYSBkMWgYCUEtaXApXQx5aHw1UGVwaUFMEX1wLRhBSGUlZUR1ABlBCDl9cWFwMUFMEX1wLRhBSaBY="
      },
      {
       "q": "What did the Ancient Egyptians make paper from?",
-      "ans": "From the papyrus plant.",
-      "alts": [
-       "papyrus",
-       "the papyrus plant",
-       "from papyrus"
-      ]
+      "e": "GFJUSRcbPkAMHRUfRVxYQgIATBlYSlhCDxFbHwMbVBAPUg8wD0kZQhoCQBgPFVpGCxUVG0xJAUAWAxUbQVgWRkFcFw1fVhUSExFFEl9MCxA+DQ=="
      }
     ]
    },
@@ -1647,11 +1499,11 @@ const EXAMS = [
     "items": [
      {
       "q": "Wadi El Gemal is in Egypt's Eastern desert.",
-      "ans": "T"
+      "e": "GFJUSRcbLBAe"
      },
      {
       "q": "Jubari was brave.",
-      "ans": "T"
+      "e": "GFJUSRcbLBAe"
      }
     ]
    },
@@ -1668,7 +1520,7 @@ const EXAMS = [
        "numbers",
        "pictures"
       ],
-      "ans": 0
+      "e": "GFJUSRcJBQ=="
      },
      {
       "q": "Making things sound like people is called [rhyme - poet - personification].",
@@ -1677,7 +1529,7 @@ const EXAMS = [
        "poet",
        "personification"
       ],
-      "ans": 2
+      "e": "GFJUSRcLBQ=="
      },
      {
       "q": "\"Life is a journey\" is an example of a [metaphor - rhyme - question].",
@@ -1686,7 +1538,7 @@ const EXAMS = [
        "rhyme",
        "question"
       ],
-      "ans": 0
+      "e": "GFJUSRcJBQ=="
      }
     ]
    },
@@ -1704,7 +1556,7 @@ const EXAMS = [
        "which",
        "who"
       ],
-      "ans": 0
+      "e": "GFJUSRcJBQ=="
      },
      {
       "q": "He plays football ................. tennis.",
@@ -1714,7 +1566,7 @@ const EXAMS = [
        "so",
        "at"
       ],
-      "ans": 0
+      "e": "GFJUSRcJBQ=="
      },
      {
       "q": "He ................. done his homework.",
@@ -1724,7 +1576,7 @@ const EXAMS = [
        "have",
        "is"
       ],
-      "ans": 1
+      "e": "GFJUSRcIBQ=="
      },
      {
       "q": "If it rained, I ................. stay at home.",
@@ -1734,7 +1586,7 @@ const EXAMS = [
        "will",
        "are"
       ],
-      "ans": 1
+      "e": "GFJUSRcIBQ=="
      }
     ]
    },
@@ -1753,7 +1605,7 @@ const EXAMS = [
        "covers",
        "."
       ],
-      "ans": "The Sahara Desert covers eleven countries ."
+      "e": "GFJUSRcbLFoGUGYKRVgKU0M0UBhISwwSAB9DDl9KWFcPFUMOQxkbXRYeQRlEXAsSTVJI"
      },
      {
       "words": [
@@ -1766,7 +1618,7 @@ const EXAMS = [
        "Western",
        "?"
       ],
-      "ans": "Has she ever visited the Western Desert ?"
+      "e": "GFJUSRcbMFMQUEYDSBkdRAYCFR1EShFGBhQVH0VcWGUGA0EOX1dYdgYDUBlZGUcQHg=="
      }
     ]
    },
@@ -1803,45 +1655,25 @@ const EXAMS = [
     "ar": "استمع وأجب عن الأسئلة",
     "en": "Listen and answer the questions",
     "marks": 4,
-    "script": "I'm Karim. I decided I wanted to be a pilot when I went to an airplane festival with my mom and dad. We saw lots of different planes flying in the sky. There was also a small museum, and I learned how air resistance helps the planes to stay in the air!",
     "items": [
      {
       "q": "What did Karim decide to be?",
-      "ans": "He decided to be a pilot.",
-      "alts": [
-       "a pilot",
-       "pilot",
-       "he decided to be a pilot"
-      ]
+      "e": "GFJUSRcbMFdDFFAIRF0dVkMEWktPXFhTQwBcB0JNVhBPUllJF2JaU0MAXAdCTVoeQQBcB0JNWh5BGFBLSVwbWwcVUUtZVlhQBlBUS11QFF0XUmgW"
      },
      {
       "q": "Where did Karim go with his parents?",
-      "ans": "To an airplane festival.",
-      "alts": [
-       "an airplane festival",
-       "airplane festival",
-       "to a festival"
-      ]
+      "e": "GFJUSRcbLF1DEVtLTFAKQg8RWw4NXx1BFxlDCkEXWh5BHBdRdhsZXEMRXBldVRlcBlBTDl5NEUQCHBdHD1gRQBMcVAVIGR5XEARcHUxVWh5BBFpLTBkeVxAEXB1MVVpvHg=="
      },
      {
       "q": "What did they see flying in the sky?",
-      "ans": "They saw lots of different planes.",
-      "alts": [
-       "planes",
-       "lots of planes",
-       "different planes"
-      ]
+      "e": "GFJUSRcbLFoGCRUYTE5YXgwERktCX1hWChZTDl9cFkZDAFkKQ1wLHEFcFwcPAyMQExxUBUhKWh5BHFofXhkXVEMAWQpDXAsQT1JRAktfHUAGHkFLXVUZXAYDFzZQ"
      },
      {
       "q": "What did Karim learn at the small museum?",
-      "ans": "He learned how air resistance helps the planes to stay in the air.",
-      "alts": [
-       "how air resistance helps the planes to stay in the air",
-       "about air resistance",
-       "air resistance"
-      ]
+      "e": "GFJUSRcbMFdDHFAKX1cdVkMYWhwNWBFAQwJQGERKDFMNE1BLRVwUQhBQQQNIGQheAh5QGA1NFxIQBFQSDVAWEhcYUEtMUAocQVwXBw8DIxALH0JLTFAKEhEVRgJeTRlcABUVA0hVCEFDBF0ODUkUUw0VRktZVlhBFxFMS0RXWEYLFRUKREtaHkERVwRYTVhTCgIVGUhKEUEXEVsISBtUEAIZR0tfXAtbEARUBU5cWm8e"
      }
-    ]
+    ],
+    "se": "GFJBSRcbMRUOUH4KX1AVHEM5FQ9IWhFWBhQVIg1OGVwXFVFLWVZYUAZQVEtdUBRdF1BCA0hXWHtDB1AFWRkMXUMRW0tMUApCDxFbDg1fHUEXGUMKQRkPWxcYFQZUGRVdDlBUBUkZHFMHXhU8SBkLUxRQWQRZSlhdBVBRAktfHUAGHkFLXVUZXAYDFQ1BQBFcBFBcBQ1NEFdDA14SAxksWgYCUEtaWAsSAhxGBA1YWEEOEVkHDVQNQQYFWEcNWBZWQzkVB0hYClwGFBUDQk5YUwoCFRlIShFBFxFbCEgZEFcPAEZLWVEdEhMcVAVISlhGDFBGH0xAWFsNUEEDSBkZWxFRFxY="
    },
    {
     "t": "box",
@@ -1858,19 +1690,19 @@ const EXAMS = [
     "items": [
      {
       "n": 1,
-      "ans": "forces"
+      "e": "GFJUSRcbHl0RE1AYD0Q="
      },
      {
       "n": 2,
-      "ans": "What"
+      "e": "GFJUSRcbL1oCBBcW"
      },
      {
       "n": 3,
-      "ans": "push"
+      "e": "GFJUSRcbCEcQGBcW"
      },
      {
       "n": 4,
-      "ans": "speed"
+      "e": "GFJUSRcbC0IGFVFJUA=="
      }
     ]
    },
@@ -1889,7 +1721,7 @@ const EXAMS = [
        "Matthew wanted to live at the North Pole forever.",
        "Matthew traveled alone without a team."
       ],
-      "ans": 1
+      "e": "GFJUSRcIBQ=="
      },
      {
       "q": "What does the word \"explorers\" mean in the text?",
@@ -1899,7 +1731,7 @@ const EXAMS = [
        "People who teach in schools.",
        "People who sell food."
       ],
-      "ans": 0
+      "e": "GFJUSRcJBQ=="
      }
     ]
    },
@@ -1912,28 +1744,15 @@ const EXAMS = [
     "items": [
      {
       "q": "Who was Matthew Henson?",
-      "ans": "He was one of the first men to reach the North Pole.",
-      "alts": [
-       "one of the first men to reach the north pole",
-       "an explorer",
-       "he was an explorer"
-      ]
+      "e": "GFJUSRcbMFdDB1QYDVYWV0MfU0tZUR0SBRlHGFkZFVcNUEEEDUsdUwAYFR9FXFh8DAJBAw1pF14GXhdHD1VaCDhSWgVIGRdUQwRdDg1fEUAQBBUGSFdYRgxQRw5MWhASFxhQS0NWCkYLUEUEQVxaHkERW0tIQQheDAJQGQ8VWloGUEIKXhkZXEMVTRtBVgpXEVJoFg=="
      },
      {
       "q": "What did Matthew Henson's bravery and strength show?",
-      "ans": "They showed that people can achieve great things when they work together and stay determined.",
-      "alts": [
-       "that people can achieve great things when they work together and stay determined",
-       "people can achieve great things"
-      ]
+      "e": "GFJUSRcbLFoGCRUYRVYPVwdQQQNMTVhCBh9FB0gZG1MNUFQIRVAdRAZQUhlIWAwSFxhcBUpKWEULFVtLWVEdS0MHWhlGGQxdBBVBA0hLWFMNFBUYWVgBEgcVQQ5fVBFcBhQbSQEbFBBZKxcfRVgMEhMVWhtBXFhRAh4VCk5REVcVFRUMX1wZRkMEXQJDXgsSFBhQBQ1NEFcaUEIEX1JYRgwXUB9FXAoSAh5RS15NGUtDFFAfSEsVWw0VUUkBGwhXDABZDg1aGVxDEVYDRFwOV0MXRw5MTVhGCxlbDF4bJU8="
      },
      {
       "q": "How did Matthew's skills help them during the journey?",
-      "ans": "He used his skills to guide the team, build shelters, and find safe paths on the ice.",
-      "alts": [
-       "to guide the team, build shelters, and find safe paths on the ice",
-       "he guided the team and built shelters"
-      ]
+      "e": "GFJUSRcbMFdDBUYOSRkQWxBQRgBEVRRBQwRaS0pMEVYGUEEDSBkMVwIdGUtPTBFeB1BGA0hVDFcRAxlLTFccEgUZWw8NShlUBlBFCllRCxIMHhUfRVxYWwAVG0kBGxQQWSsXH0IZH0cKFFBLWVEdEhcVVAYBGRpHChxRS15RHV4XFUcYARkZXAdQUwJDXVhBAhZQS11YDFoQUFoFDU0QV0MZVg4PFVpaBlBSHkRdHVZDBF0ODU0dUw5QVAVJGRpHChxBS15RHV4XFUcYD2QF"
      }
     ]
    },
@@ -1945,11 +1764,11 @@ const EXAMS = [
     "items": [
      {
       "q": "Jubari and Subira got enough water to survive from acacia leaves.",
-      "ans": "T"
+      "e": "GFJUSRcbLBAe"
      },
      {
       "q": "When Jubari went north to Ras Hankorab beach he saw a dugong.",
-      "ans": "F"
+      "e": "GFJUSRcbPhAe"
      }
     ]
    },
@@ -1966,7 +1785,7 @@ const EXAMS = [
        "poet",
        "poetry"
       ],
-      "ans": 1
+      "e": "GFJUSRcIBQ=="
      },
      {
       "q": "Poems that have [rhyme - personification - words] have a rhyme scheme.",
@@ -1975,7 +1794,7 @@ const EXAMS = [
        "personification",
        "words"
       ],
-      "ans": 0
+      "e": "GFJUSRcJBQ=="
      },
      {
       "q": "A [rhyme - poem - metaphor] is when we say one thing is another thing.",
@@ -1984,7 +1803,7 @@ const EXAMS = [
        "poem",
        "metaphor"
       ],
-      "ans": 2
+      "e": "GFJUSRcLBQ=="
      }
     ]
    },
@@ -2002,7 +1821,7 @@ const EXAMS = [
        "which",
        "when"
       ],
-      "ans": 2
+      "e": "GFJUSRcLBQ=="
      },
      {
       "q": "I love football ................. I love tennis, too.",
@@ -2012,7 +1831,7 @@ const EXAMS = [
        "so",
        "because"
       ],
-      "ans": 0
+      "e": "GFJUSRcJBQ=="
      },
      {
       "q": "Kamal has ................. photos of many extreme weather events.",
@@ -2022,7 +1841,7 @@ const EXAMS = [
        "taking",
        "taken"
       ],
-      "ans": 3
+      "e": "GFJUSRcKBQ=="
      },
      {
       "q": "If I flew in a hot air balloon, I ................. be frightened.",
@@ -2032,7 +1851,7 @@ const EXAMS = [
        "can't",
        "didn't"
       ],
-      "ans": 1
+      "e": "GFJUSRcIBQ=="
      }
     ]
    },
@@ -2050,7 +1869,7 @@ const EXAMS = [
        "copper",
        "?"
       ],
-      "ans": "Why was copper important ?"
+      "e": "GFJUSRcbL1oaUEIKXhkbXRMAUBkNUBVCDAJBCkNNWA1BDQ=="
      },
      {
       "words": [
@@ -2063,7 +1882,7 @@ const EXAMS = [
        "honey",
        "?"
       ],
-      "ans": "What kind of texture does honey have ?"
+      "e": "GFJUSRcbL1oCBBUARFccEgwWFR9IQQxHERUVD0JcCxILH1sOVBkQUxUVFVQPRA=="
      }
     ]
    },
@@ -2100,43 +1919,25 @@ const EXAMS = [
     "ar": "استمع وأجب عن الأسئلة",
     "en": "Listen and answer the questions",
     "marks": 4,
-    "script": "We have a big library at school. We visit the school library at break. Ahmed likes historical books. He reads historical books and takes notes after reading. He feels very happy and proud when he finishes a good book.",
     "items": [
      {
       "q": "When do the students visit the school library?",
-      "ans": "At break.",
-      "alts": [
-       "at break",
-       "break",
-       "in the break"
-      ]
+      "e": "GFJUSRcbOUZDEkcOTFJWEE9SWUkXYlpTF1BXGUhYExBPUlcZSFgTEE9SXAUNTRBXQxJHDkxSWm8e"
      },
      {
       "q": "What kind of books does Ahmed like?",
-      "ans": "He likes historical books.",
-      "alts": [
-       "historical books",
-       "history books"
-      ]
+      "e": "GFJUSRcbMFdDHFwASEpYWgoDQQRfUBtTD1BXBEJSCxxBXBcHDwMjEAsZRh9CSxFRAhwVCUJWE0FBXBcDREoMXREJFQlCVhNBQS1I"
      },
      {
       "q": "What does Ahmed take after reading?",
-      "ans": "He takes notes.",
-      "alts": [
-       "notes",
-       "he takes notes"
-      ]
+      "e": "GFJUSRcbMFdDBFQASEpYXAwEUBgDG1QQD1IPMA9XF0YGAxdHD1EdEhcRXg5eGRZdFxVGSXBE"
      },
      {
       "q": "How does he feel when he finishes a good book?",
-      "ans": "He feels very happy and proud.",
-      "alts": [
-       "happy and proud",
-       "very happy and proud",
-       "happy"
-      ]
+      "e": "GFJUSRcbMFdDFlAOQUpYRAYCTEtFWAhCGlBUBUkZCEAMBVFFDxVaXkFKbklFWAhCGlBUBUkZCEAMBVFJARsOVxEJFQNMSQhLQxFbDw1JCl0WFBdHD1EZQhMJFzZQ"
      }
-    ]
+    ],
+    "se": "GFJBSRcbL1dDGFQdSBkZEgEZUktBUBpAAgJMS0xNWEEAGFoEQRdYZQZQQwJeUAwSFxhQS15aEF0MHBUHRFsKUxEJFQpZGRpABhFeRQ14EF8GFBUHRFIdQUMYXBhZVgpbABFZS09WF1kQXhUjSBkKVwIURktFUAtGDAJcCExVWFAMH14YDVgWVkMEVABISlhcDARQGA1YHkYGAhUZSFgcWw0XG0tlXFhUBhVZGA1PHUAaUF0KXUkBEgIeUUtdSxdHB1BCA0hXWFoGUFMCQ1ALWgYDFQoNXhddB1BXBEJSVhAe"
    },
    {
     "t": "box",
@@ -2153,19 +1954,19 @@ const EXAMS = [
     "items": [
      {
       "n": 1,
-      "ans": "invented"
+      "e": "GFJUSRcbEVwVFVsfSF1aTw=="
      },
      {
       "n": 2,
-      "ans": "water"
+      "e": "GFJUSRcbD1MXFUdJUA=="
      },
      {
       "n": 3,
-      "ans": "famous"
+      "e": "GFJUSRcbHlMOH0AYD0Q="
      },
      {
       "n": 4,
-      "ans": "wings"
+      "e": "GFJUSRcbD1sNF0ZJUA=="
      }
     ]
    },
@@ -2184,7 +1985,7 @@ const EXAMS = [
        "to the farm",
        "home"
       ],
-      "ans": 3
+      "e": "GFJUSRcKBQ=="
      },
      {
       "q": "Goha used to go to the village market to ................. donkeys.",
@@ -2194,7 +1995,7 @@ const EXAMS = [
        "play",
        "drink"
       ],
-      "ans": 0
+      "e": "GFJUSRcJBQ=="
      }
     ]
    },
@@ -2207,29 +2008,15 @@ const EXAMS = [
     "items": [
      {
       "q": "How many donkeys were there with Goha?",
-      "ans": "There were ten donkeys.",
-      "alts": [
-       "ten",
-       "ten donkeys",
-       "10"
-      ]
+      "e": "GFJUSRcbLFoGAlBLWlwKV0MEUAUNXRdcCBVMGAMbVBAPUg8wD00dXEFcFx9IV1hWDB5eDlRKWh5BQQVJcEQ="
      },
      {
       "q": "Why did he decide to ride one of his donkeys at first?",
-      "ans": "Because he felt tired.",
-      "alts": [
-       "he felt tired",
-       "because he was tired",
-       "he was tired"
-      ]
+      "e": "GFJUSRcbOlcAEUAYSBkQV0MWUAdZGQxbERVRRQ8VWl5BSm5JRVxYVAYcQUtZUApXB1IZSU9cG1MWA1BLRVxYRQIDFR9ESx1WQVwXA0gZD1MQUEECX1wcED4N"
      },
      {
       "q": "How did Goha feel when he counted the donkeys again?",
-      "ans": "He was surprised.",
-      "alts": [
-       "surprised",
-       "he felt surprised"
-      ]
+      "e": "GFJUSRcbMFdDB1QYDUoNQBMCXBhIXVYQT1JZSRdiWkEWAkUZREodVkFcFwNIGR5XDwQVGFhLCEAKA1APD2QF"
      }
     ]
    },
@@ -2241,11 +2028,11 @@ const EXAMS = [
     "items": [
      {
       "q": "Jubari was a brave and curious son.",
-      "ans": "T"
+      "e": "GFJUSRcbLBAe"
      },
      {
       "q": "The mangroves were too sweet.",
-      "ans": "F"
+      "e": "GFJUSRcbPhAe"
      }
     ]
    },
@@ -2262,7 +2049,7 @@ const EXAMS = [
        "personification",
        "words"
       ],
-      "ans": 0
+      "e": "GFJUSRcJBQ=="
      },
      {
       "q": "The poet uses personification when the trees [bow down - grow tall - have leaves].",
@@ -2271,7 +2058,7 @@ const EXAMS = [
        "grow tall",
        "have leaves"
       ],
-      "ans": 0
+      "e": "GFJUSRcJBQ=="
      },
      {
       "q": "\"The sky puts on its winter coat\". This is an example of [personification - rhyme - metaphor].",
@@ -2280,7 +2067,7 @@ const EXAMS = [
        "rhyme",
        "metaphor"
       ],
-      "ans": 0
+      "e": "GFJUSRcJBQ=="
      }
     ]
    },
@@ -2298,7 +2085,7 @@ const EXAMS = [
        "who",
        "which"
       ],
-      "ans": 2
+      "e": "GFJUSRcLBQ=="
      },
      {
       "q": "People have ................. fish from the river for thousands of years.",
@@ -2308,7 +2095,7 @@ const EXAMS = [
        "eating",
        "eaten"
       ],
-      "ans": 3
+      "e": "GFJUSRcKBQ=="
      },
      {
       "q": "If I ................. dinosaur bones, I would call the museum.",
@@ -2318,7 +2105,7 @@ const EXAMS = [
        "finding",
        "find"
       ],
-      "ans": 0
+      "e": "GFJUSRcJBQ=="
      },
      {
       "q": "You live in Egypt, ................. you?",
@@ -2328,7 +2115,7 @@ const EXAMS = [
        "can't",
        "didn't"
       ],
-      "ans": 1
+      "e": "GFJUSRcIBQ=="
      }
     ]
    },
@@ -2348,7 +2135,7 @@ const EXAMS = [
        "power",
        "."
       ],
-      "ans": "Captain Nemo increased the engine's power ."
+      "e": "GFJUSRcbO1MTBFQCQxk2Vw4fFQJDWgpXAgNQDw1NEFdDFVsMRFcdFRBQRQRaXAoSTVJI"
      },
      {
       "words": [
@@ -2360,7 +2147,7 @@ const EXAMS = [
        "an engineer",
        "."
       ],
-      "ans": "I would love to be an engineer ."
+      "e": "GFJUSRcbMRIUH0AHSRkUXRUVFR9CGRpXQxFbS0hXH1sNFVAZDRdaTw=="
      }
     ]
    },
@@ -2397,45 +2184,25 @@ const EXAMS = [
     "ar": "استمع وأجب عن الأسئلة",
     "en": "Listen and answer the questions",
     "marks": 4,
-    "script": "We were at the lab today to do an experiment. Miss Nadia put some water in a pan. When she heated the water, it turned to steam. When we put the water in a freezer, it turned into ice.",
     "items": [
      {
       "q": "Where were we today?",
-      "ans": "At the lab.",
-      "alts": [
-       "at the lab",
-       "the lab",
-       "lab",
-       "in the lab"
-      ]
+      "e": "GFJUSRcbOUZDBF0ODVUZUE1SGUlBG0JpQRFBS1lRHRIPEVdJARsMWgZQWQpPG1QQDxFXSQEbEVxDBF0ODVUZUEEtSA=="
      },
      {
       "q": "Who put some water in a pan?",
-      "ans": "Miss Nadia.",
-      "alts": [
-       "miss nadia",
-       "nadia"
-      ]
+      "e": "GFJUSRcbNVsQAxUlTF0RU01SGUlBG0JpQR1cGF4ZFlMHGVRJARsWUwcZVElwRA=="
      },
      {
       "q": "What happened when she heated the water?",
-      "ans": "It turned to steam.",
-      "alts": [
-       "it turned to steam",
-       "it turned into steam",
-       "steam"
-      ]
+      "e": "GFJUSRcbMUZDBEAZQ1wcEhcfFRhZXBlfTVIZSUEbQmlBGUFLWUwKXAYUFR9CGQtGBhFYSQEbEUZDBEAZQ1wcEgoeQQQNSgxXAh0XRw9KDFcCHRc2UA=="
      },
      {
       "q": "What happened when we put the water in a freezer?",
-      "ans": "It turned into ice.",
-      "alts": [
-       "it turned into ice",
-       "it turned to ice",
-       "ice"
-      ]
+      "e": "GFJUSRcbMUZDBEAZQ1wcEgoeQQQNUBtXTVIZSUEbQmlBGUFLWUwKXAYUFQJDTRcSChNQSQEbEUZDBEAZQ1wcEhcfFQJOXFoeQRlWDg9kBQ=="
      }
-    ]
+    ],
+    "se": "GFJBSRcbL1dDB1AZSBkZRkMEXQ4NVRlQQwRaD0xAWEYMUFEEDVgWEgYIRQ5fUBVXDQQbS2BQC0FDPlQPRFhYQhYEFRhCVB0SFBFBDl8ZEVxDERUbTFdWEjQYUAUNShBXQxhQCllcHBIXGFBLWlgMVxFcFQJZGQxHER5QDw1NFxIQBFAKQBdYZQsVW0taXFhCFgQVH0VcWEUCBFAZDVAWEgJQUxlIXAJXEVwVAlkZDEcRHlAPDVAWRgxQXAhIF1pP"
    },
    {
     "t": "box",
@@ -2452,19 +2219,19 @@ const EXAMS = [
     "items": [
      {
       "n": 1,
-      "ans": "Nile"
+      "e": "GFJUSRcbNlsPFRcW"
      },
      {
       "n": 2,
-      "ans": "bricks"
+      "e": "GFJUSRcbGkAKE14YD0Q="
      },
      {
       "n": 3,
-      "ans": "strong"
+      "e": "GFJUSRcbC0YRH1sMD0Q="
      },
      {
       "n": 4,
-      "ans": "skin"
+      "e": "GFJUSRcbC1kKHhcW"
      }
     ]
    },
@@ -2483,7 +2250,7 @@ const EXAMS = [
        "branches",
        "trunks"
       ],
-      "ans": 0
+      "e": "GFJUSRcJBQ=="
      },
      {
       "q": "Vitamin D can help protect us from getting ................. .",
@@ -2493,7 +2260,7 @@ const EXAMS = [
        "sick",
        "busy"
       ],
-      "ans": 2
+      "e": "GFJUSRcLBQ=="
      }
     ]
    },
@@ -2506,30 +2273,15 @@ const EXAMS = [
     "items": [
      {
       "q": "Why is sunlight important for people?",
-      "ans": "It helps protect us from getting sick and gives us vitamin D.",
-      "alts": [
-       "it helps protect us from getting sick",
-       "we get vitamin d from it",
-       "it gives us vitamin d"
-      ]
+      "e": "GFJUSRcbMUZDGFAHXUpYQhEfQQ5OTVhHEFBTGUJUWFUGBEECQ15YQQoTXktMVxwSBBlDDl4ZDUFDBlwfTFQRXEM0G0kBGxQQWSsXAlkZEFcPAEZLXUsXRgYTQUtYSlhUER9YS0pcDEYKHlJLXlAbWUFcFxxIGR9XF1BDAllYFVsNUFFLS0sXX0MZQUkBGxFGQxdcHUhKWEcQUEMCWVgVWw1QUUlwRA=="
      },
      {
       "q": "What does our blood contain?",
-      "ans": "It contains nutrients and oxygen.",
-      "alts": [
-       "nutrients and oxygen",
-       "it contains nutrients and oxygen"
-      ]
+      "e": "GFJUSRcbMUZDE1oFWVgRXBBQWx5ZSxFXDQRGS0xXHBIMCEwMSFdWEE9SWUkXYlpcFgRHAkhXDEFDEVsPDVYASwQVW0kBGxFGQxNaBVlYEVwQUFseWUsRVw0ERktMVxwSDAhMDEhXWm8e"
      },
      {
       "q": "How can we get vitamin D?",
-      "ans": "From sunlight.",
-      "alts": [
-       "from sunlight",
-       "sunlight",
-       "from the sun",
-       "the sun"
-      ]
+      "e": "GFJUSRcbPkAMHRUYWFcUWwQYQUUPFVpeQUpuSUtLF19DA0AFQVAfWhdSGUleTBZeChddHw8VWlQRH1hLWVEdEhAFW0kBGwxaBlBGHkMbJU8="
      }
     ]
    },
@@ -2541,11 +2293,11 @@ const EXAMS = [
     "items": [
      {
       "q": "Subira taught Jubari how to be close to predators.",
-      "ans": "F"
+      "e": "GFJUSRcbPhAe"
      },
      {
       "q": "Gazelles can run quickly on the soft sand.",
-      "ans": "F"
+      "e": "GFJUSRcbPhAe"
      }
     ]
    },
@@ -2562,7 +2314,7 @@ const EXAMS = [
        "through",
        "I"
       ],
-      "ans": 1
+      "e": "GFJUSRcIBQ=="
      },
      {
       "q": "A poet uses [music - words - signs] to make things sound like people.",
@@ -2571,7 +2323,7 @@ const EXAMS = [
        "words",
        "signs"
       ],
-      "ans": 1
+      "e": "GFJUSRcIBQ=="
      },
      {
       "q": "A [rhyme - poem - metaphor] is when we say one thing is another thing.",
@@ -2580,7 +2332,7 @@ const EXAMS = [
        "poem",
        "metaphor"
       ],
-      "ans": 2
+      "e": "GFJUSRcLBQ=="
      }
     ]
    },
@@ -2598,7 +2350,7 @@ const EXAMS = [
        "wasn't he",
        "was he"
       ],
-      "ans": 1
+      "e": "GFJUSRcIBQ=="
      },
      {
       "q": "We should take our umbrellas ................. it's raining.",
@@ -2608,7 +2360,7 @@ const EXAMS = [
        "and",
        "because"
       ],
-      "ans": 3
+      "e": "GFJUSRcKBQ=="
      },
      {
       "q": "I have an important exam tomorrow. I ................. study hard.",
@@ -2618,7 +2370,7 @@ const EXAMS = [
        "couldn't",
        "might"
       ],
-      "ans": 0
+      "e": "GFJUSRcJBQ=="
      },
      {
       "q": "Have you ever ................. to Rome?",
@@ -2628,7 +2380,7 @@ const EXAMS = [
        "be",
        "been"
       ],
-      "ans": 3
+      "e": "GFJUSRcKBQ=="
      }
     ]
    },
@@ -2648,7 +2400,7 @@ const EXAMS = [
        "us",
        "?"
       ],
-      "ans": "How can mangrove trees help us ?"
+      "e": "GFJUSRcbMF0UUFYKQxkVUw0XRwRbXFhGERVQGA1RHV4TUEAYDQZaTw=="
      },
      {
       "words": [
@@ -2661,7 +2413,7 @@ const EXAMS = [
        "as a",
        "."
       ],
-      "ans": "The ecosystem can be as small as a pond ."
+      "e": "GFJUSRcbLFoGUFAIQkoBQRcVWEtOWBYSARUVCl4ZC18CHFlLTEpYU0MAWgVJGVYQHg=="
      }
     ]
    },
@@ -2698,40 +2450,25 @@ const EXAMS = [
     "ar": "استمع وأجب عن الأسئلة",
     "en": "Listen and answer the questions",
     "marks": 4,
-    "script": "There are many physical properties. Texture is the feel of something. Odor is the smell of something. Mass is how heavy something is. Honey is sticky, soft and smooth.",
     "items": [
      {
       "q": "What is texture?",
-      "ans": "It is the feel of something.",
-      "alts": [
-       "the feel of something",
-       "the feel"
-      ]
+      "e": "GFJUSRcbMUZDGUZLWVEdEgUVUAcNVh4SEB9YDllREVwEXhdHD1VaCDhSQQNIGR5XBhwVBEsZC10OFUEDRFcfEE9SQQNIGR5XBhwXNlA="
      },
      {
       "q": "What is odor?",
-      "ans": "It is the smell of something.",
-      "alts": [
-       "the smell of something",
-       "the smell"
-      ]
+      "e": "GFJUSRcbMUZDGUZLWVEdEhAdUAdBGRdUQwNaBkhNEFsNFxtJARsUEFkrFx9FXFhBDhVZBw1WHhIQH1gOWVERXARSGUlZUR0SEB1QB0EbJU8="
      },
      {
       "q": "What is mass?",
-      "ans": "It is how heavy something is.",
-      "alts": [
-       "how heavy something is",
-       "how heavy something is"
-      ]
+      "e": "GFJUSRcbMUZDGUZLRVYPEgsVVB1UGQtdDhVBA0RXHxIKAxtJARsUEFkrFwNCTlhaBhFDEg1KF18GBF0CQ15YWxBSGUlFVg8SCxVUHVQZC10OFUEDRFcfEgoDFzZQ"
      },
      {
       "q": "What is sticky, soft and smooth?",
-      "ans": "Honey is sticky, soft and smooth.",
-      "alts": [
-       "honey"
-      ]
+      "e": "GFJUSRcbMF0NFUxLREpYQRcZVgBUFVhBDBZBS0xXHBIQHVoEWVFWEE9SWUkXYlpaDB5QEg9kBQ=="
      }
-    ]
+    ],
+    "se": "GFJBSRcbLFoGAlBLTEsdEg4RWxINSRBLEBlWCkEZCEAMAFAZWVAdQU1QYQ5VTQ1ABlBcGA1NEFdDFlAOQRkXVEMDWgZITRBbDRcbS2JdF0BDGUZLWVEdEhAdUAdBGRdUQwNaBkhNEFsNFxtLYFgLQUMZRktFVg8SCxVUHVQZC10OFUEDRFcfEgoDG0tlVhZXGlBcGA1KDFsAG0xHDUoXVBdQVAVJGQtfDB9BAwMbBQ=="
    },
    {
     "t": "box",
@@ -2748,19 +2485,19 @@ const EXAMS = [
     "items": [
      {
       "n": 1,
-      "ans": "cycling"
+      "e": "GFJUSRcbG0sAHFwFShsF"
      },
      {
       "n": 2,
-      "ans": "Where"
+      "e": "GFJUSRcbL1oGAlBJUA=="
      },
      {
       "n": 3,
-      "ans": "club"
+      "e": "GFJUSRcbG14WEhcW"
      },
      {
       "n": 4,
-      "ans": "How often"
+      "e": "GFJUSRcbMF0UUFoNWVwWEB4="
      }
     ]
    },
@@ -2779,7 +2516,7 @@ const EXAMS = [
        "the boy",
        "the river"
       ],
-      "ans": 0
+      "e": "GFJUSRcJBQ=="
      },
      {
       "q": "The word \"angry\" is the opposite of \".................\".",
@@ -2789,7 +2526,7 @@ const EXAMS = [
        "worried",
        "calm"
       ],
-      "ans": 3
+      "e": "GFJUSRcKBQ=="
      }
     ]
    },
@@ -2802,30 +2539,15 @@ const EXAMS = [
     "items": [
      {
       "q": "Where was Zaher when he heard the cry for help?",
-      "ans": "He was on the bridge.",
-      "alts": [
-       "on the bridge",
-       "he was crossing the bridge",
-       "the bridge"
-      ]
+      "e": "GFJUSRcbMFdDB1QYDVYWEhcYUEtPSxFWBBUbSQEbFBBZKxcEQxkMWgZQVxlEXR9XQVwXA0gZD1MQUFYZQkoLWw0XFR9FXFhQERlRDEgbVBAXGFBLT0sRVgQVFzZQ"
      },
      {
       "q": "Who were angry with Zaher? Why?",
-      "ans": "The people on the big boat were angry because they were making a film of that boy in the water.",
-      "alts": [
-       "the people on the big boat",
-       "because they were making a film",
-       "they were making a film of the boy"
-      ]
+      "e": "GFJUSRcbLFoGUEUOQkkUV0MfW0tZUR0SARlSS09WGUZDB1AZSBkZXAQCTEtPXBtTFgNQS1lRHUtDB1AZSBkVUwgZWwwNWFhUChxYS0JfWEYLEUFLT1YBEgoeFR9FXFhFAgRQGQMbVBAPUg8wD00QV0MAUARdVR0SDB4VH0VcWFAKFxUJQlgMEE9SVw5OWA1BBlBBA0hAWEUGAlBLQFgTWw0XFQoNXxFeDlIZSVlRHUtDB1AZSBkVUwgZWwwNWFhUChxYS0JfWEYLFRUJQkBabx4="
      },
      {
       "q": "Who was on the small boat?",
-      "ans": "A boy was on the small boat.",
-      "alts": [
-       "a boy",
-       "the boy",
-       "boy"
-      ]
+      "e": "GFJUSRcbORIBH0xLWlgLEgweFR9FXFhBDhFZBw1bF1MXXhdHD1VaCDhSVEtPVgEQT1JBA0gZGl0aUhlJT1YBED4N"
      }
     ]
    },
@@ -2837,11 +2559,11 @@ const EXAMS = [
     "items": [
      {
       "q": "Gebel Elba is the turtle's home.",
-      "ans": "F"
+      "e": "GFJUSRcbPhAe"
      },
      {
       "q": "Jubari's hooves were going into the ground.",
-      "ans": "T"
+      "e": "GFJUSRcbLBAe"
      }
     ]
    },
@@ -2858,7 +2580,7 @@ const EXAMS = [
        "Trembling",
        "Bowing"
       ],
-      "ans": 1
+      "e": "GFJUSRcIBQ=="
      },
      {
       "q": "In [personification - rhyme - metaphor], a poet uses words to make things sound like people.",
@@ -2867,7 +2589,7 @@ const EXAMS = [
        "rhyme",
        "metaphor"
       ],
-      "ans": 0
+      "e": "GFJUSRcJBQ=="
      },
      {
       "q": "The word [rhyme - metaphor - personification] means that words have the same ending sound.",
@@ -2876,7 +2598,7 @@ const EXAMS = [
        "metaphor",
        "personification"
       ],
-      "ans": 0
+      "e": "GFJUSRcJBQ=="
      }
     ]
    },
@@ -2894,7 +2616,7 @@ const EXAMS = [
        "fixes",
        "fixing"
       ],
-      "ans": 0
+      "e": "GFJUSRcJBQ=="
      },
      {
       "q": "Mona can ................. well.",
@@ -2904,7 +2626,7 @@ const EXAMS = [
        "cooking",
        "cooks"
       ],
-      "ans": 1
+      "e": "GFJUSRcIBQ=="
      },
      {
       "q": "We're good people, ................. we?",
@@ -2914,7 +2636,7 @@ const EXAMS = [
        "are",
        "don't"
       ],
-      "ans": 1
+      "e": "GFJUSRcIBQ=="
      },
      {
       "q": "If he ................. up early, he will make breakfast.",
@@ -2924,7 +2646,7 @@ const EXAMS = [
        "got",
        "getting"
       ],
-      "ans": 0
+      "e": "GFJUSRcJBQ=="
      }
     ]
    },
@@ -2944,7 +2666,7 @@ const EXAMS = [
        "fishing",
        "."
       ],
-      "ans": "Damietta is an important fishing center ."
+      "e": "GFJUSRcbPFMOGVAfWVhYWxBQVAUNUBVCDAJBCkNNWFQKA10CQ15YUQYeQQ5fGVYQHg=="
      },
      {
       "words": [
@@ -2955,7 +2677,7 @@ const EXAMS = [
        "waterfalls",
        "?"
       ],
-      "ans": "How high are the waterfalls ?"
+      "e": "GFJUSRcbMF0UUF0CSlFYUxEVFR9FXFhFAgRQGUtYFF4QUApJUA=="
      }
     ]
    },
@@ -2992,41 +2714,25 @@ const EXAMS = [
     "ar": "استمع وأجب عن الأسئلة",
     "en": "Listen and answer the questions",
     "marks": 4,
-    "script": "Mangrove trees can grow in salt water. They are important because they protect the marine ecosystem. The leaves of mangrove trees take more carbon dioxide from the air. Bees can make a lot of honey from the flowers of mangrove trees.",
     "items": [
      {
       "q": "Where can mangrove trees grow?",
-      "ans": "In salt water.",
-      "alts": [
-       "salt water",
-       "in salty water"
-      ]
+      "e": "GFJUSRcbMVxDA1QHWRkPUxcVR0UPFVpeQUpuSV5YFEZDB1QfSEtaHkEZW0teWBRGGlBCCllcChA+DQ=="
      },
      {
       "q": "What ecosystem do mangrove trees protect?",
-      "ans": "They protect the marine ecosystem.",
-      "alts": [
-       "the marine ecosystem",
-       "marine ecosystem"
-      ]
+      "e": "GFJUSRcbLFoGCRUbX1YMVwAEFR9FXFhfAgJcBUgZHVEMA0wYWVwVHEFcFwcPAyMQFxhQS0BYClsNFRUOTlYLSxAEUAYPFVpfAgJcBUgZHVEMA0wYWVwVED4N"
      },
      {
       "q": "What do the leaves of mangrove trees take from the air?",
-      "ans": "They take carbon dioxide from the air.",
-      "alts": [
-       "carbon dioxide",
-       "co2"
-      ]
+      "e": "GFJUSRcbLFoGCRUfTFIdEgARRwlCV1hWCh9NAklcWFQRH1hLWVEdEgIZR0UPFVpeQUpuSU5YClAMHhUPRFYAWwcVF0cPWhcAQS1I"
      },
      {
       "q": "What can bees make?",
-      "ans": "They can make honey.",
-      "alts": [
-       "honey",
-       "bees can make honey"
-      ]
+      "e": "GFJUSRcbLFoGCRUITFdYXwIbUEtFVhZXGl4XRw9VWgg4Ul0EQ1wBEE9SVw5ISlhRAh4VBkxSHRILH1sOVBslTw=="
      }
-    ]
+    ],
+    "se": "GFJBSRcbNVMNF0cEW1xYRhEVUBgNWhlcQxdHBFoZEVxDA1QHWRkPUxcVR0UNbRBXGlBUGUgZEV8TH0cfTFcMEgEVVgpYSh0SFxhQEg1JCl0XFVYfDU0QV0MdVBlEVx0SBhNaGFRKDFcOXhU/RVxYXgYRQw5eGRdUQx1UBUpLF0QGUEEZSFwLEhcRXg4NVBdABlBWCl9bF1xDFFwEVVAcV0MWRwRAGQxaBlBUAl8XWHAGFUZLTlgWEg4RXg4NWFheDAQVBEsZEF0NFUxLS0sXX0MEXQ4NXxRdFBVHGA1WHhIOEVsMX1YOV0MERw5ISlYQHg=="
    },
    {
     "t": "box",
@@ -3043,19 +2749,19 @@ const EXAMS = [
     "items": [
      {
       "n": 1,
-      "ans": "waterfalls"
+      "e": "GFJUSRcbD1MXFUcNTFUUQUEN"
      },
      {
       "n": 2,
-      "ans": "oasis"
+      "e": "GFJUSRcbF1MQGUZJUA=="
      },
      {
       "n": 3,
-      "ans": "tunnel"
+      "e": "GFJUSRcbDEcNHlAHD0Q="
      },
      {
       "n": 4,
-      "ans": "flamingo"
+      "e": "GFJUSRcbHl4CHVwFSlZaTw=="
      }
     ]
    },
@@ -3074,7 +2780,7 @@ const EXAMS = [
        "milk",
        "carrot"
       ],
-      "ans": 1
+      "e": "GFJUSRcIBQ=="
      },
      {
       "q": "At last, the mother was ................. .",
@@ -3084,7 +2790,7 @@ const EXAMS = [
        "happy",
        "disappointed"
       ],
-      "ans": 2
+      "e": "GFJUSRcLBQ=="
      }
     ]
    },
@@ -3097,28 +2803,15 @@ const EXAMS = [
     "items": [
      {
       "q": "Why was the little rabbit angry with his mother?",
-      "ans": "Because she always fed him carrots.",
-      "alts": [
-       "she always fed him carrots",
-       "because she fed him carrots"
-      ]
+      "e": "GFJUSRcbOlcAEUAYSBkLWgZQVAdaWAFBQxZQDw1REV9DE1QZX1YMQU1SGUlBG0JpQQNdDg1YFEUCCUZLS1wcEgsZWEtOWApADARGSQEbGlcAEUAYSBkLWgZQUw5JGRBbDlBWCl9LF0YQUmgW"
      },
      {
       "q": "How many animals did the little rabbit meet?",
-      "ans": "He met three animals.",
-      "alts": [
-       "three",
-       "three animals",
-       "3"
-      ]
+      "e": "GFJUSRcbMFdDHVAfDU0QQAYVFQpDUBVTDwMbSQEbFBBZKxcfRUsdV0FcFx9FSx1XQxFbAkBYFEFBXBdYD2QF"
      },
      {
       "q": "Why didn't the little rabbit eat the fish?",
-      "ans": "Because he didn't know how to eat it.",
-      "alts": [
-       "he didn't know how to eat it",
-       "because he did not know how to eat it"
-      ]
+      "e": "GFJUSRcbOlcAEUAYSBkQV0MUXA9DHgwSCB5aHA1RF0VDBFpLSFgMEgoEG0kBGxQQWSsXA0gZHFsHHhIfDVIWXRRQXQRaGQxdQxVUHw1QDBBPUlcOTlgNQQZQXQ4NXRFWQx5aHw1SFl0UUF0EWhkMXUMVVB8NUAwQPg0="
      }
     ]
    },
@@ -3130,11 +2823,11 @@ const EXAMS = [
     "items": [
      {
       "q": "Jubari is a brave and curious son.",
-      "ans": "T"
+      "e": "GFJUSRcbLBAe"
      },
      {
       "q": "Acacia trees need the gazelles.",
-      "ans": "T"
+      "e": "GFJUSRcbLBAe"
      }
     ]
    },
@@ -3151,7 +2844,7 @@ const EXAMS = [
        "rhymes",
        "reads"
       ],
-      "ans": 1
+      "e": "GFJUSRcIBQ=="
      },
      {
       "q": "\"The trees bow down their heads\" means the trees move like [people - clouds - birds].",
@@ -3160,7 +2853,7 @@ const EXAMS = [
        "clouds",
        "birds"
       ],
-      "ans": 0
+      "e": "GFJUSRcJBQ=="
      },
      {
       "q": "\"The sky puts on its winter coat\". This is an example of [personification - rhyme - metaphor].",
@@ -3169,7 +2862,7 @@ const EXAMS = [
        "rhyme",
        "metaphor"
       ],
-      "ans": 0
+      "e": "GFJUSRcJBQ=="
      }
     ]
    },
@@ -3187,7 +2880,7 @@ const EXAMS = [
        "and",
        "so"
       ],
-      "ans": 0
+      "e": "GFJUSRcJBQ=="
      },
      {
       "q": "Have you ever ................. a new mobile?",
@@ -3197,7 +2890,7 @@ const EXAMS = [
        "buys",
        "bought"
       ],
-      "ans": 3
+      "e": "GFJUSRcKBQ=="
      },
      {
       "q": "I ................. visit my grandma or my uncle. I'm not sure.",
@@ -3207,7 +2900,7 @@ const EXAMS = [
        "mustn't",
        "don't"
       ],
-      "ans": 1
+      "e": "GFJUSRcIBQ=="
      },
      {
       "q": "Did she ................. to the park four days ago?",
@@ -3217,7 +2910,7 @@ const EXAMS = [
        "went",
        "gone"
       ],
-      "ans": 0
+      "e": "GFJUSRcJBQ=="
      }
     ]
    },
@@ -3236,7 +2929,7 @@ const EXAMS = [
        "famous",
        "."
       ],
-      "ans": "Abbas Ibn Firnas was a famous inventor ."
+      "e": "GFJUSRcbOVABEUZLZFsWEiUZRwVMSlhFAgMVCg1fGV8MBUZLRFcOVw0EWhkNF1pP"
      },
      {
       "words": [
@@ -3249,7 +2942,7 @@ const EXAMS = [
        "stop",
        "?"
       ],
-      "ans": "What do you use to stop the bike ?"
+      "e": "GFJUSRcbL1oCBBUPQhkBXRZQQBhIGQxdQwNBBF0ZDFoGUFcCRlxYDUEN"
      }
     ]
    },
@@ -3286,42 +2979,25 @@ const EXAMS = [
     "ar": "استمع وأجب عن الأسئلة",
     "en": "Listen and answer the questions",
     "marks": 4,
-    "script": "Mount Kilimanjaro is the tallest mountain in Africa. Mount Kilimanjaro is made of three volcanoes. It is difficult to climb because it is very big. It has lots of different ecosystems. It starts in the hot grassland. Farther up, there are tropical rainforests, and at the top there is snow and ice.",
     "items": [
      {
       "q": "What is the tallest mountain in Africa?",
-      "ans": "Mount Kilimanjaro.",
-      "alts": [
-       "mount kilimanjaro",
-       "kilimanjaro"
-      ]
+      "e": "GFJUSRcbNV0WHkFLZlAUWw4RWwFMSxccQVwXBw8DIxAOH0AFWRkTWw8ZWApDUxlADFIZSUZQFFsOEVsBTEsXED4N"
      },
      {
       "q": "How many volcanoes is Mount Kilimanjaro made of?",
-      "ans": "Three volcanoes.",
-      "alts": [
-       "three",
-       "3",
-       "three volcanoes"
-      ]
+      "e": "GFJUSRcbLFoRFVBLW1YUUQIeWg5eF1oeQRwXUXYbDFoRFVBJARtLEE9SQQNfXB0SFR9ZCExXF1cQUmgW"
      },
      {
       "q": "Why is it difficult to climb Mount Kilimanjaro?",
-      "ans": "Because it is very big.",
-      "alts": [
-       "it is very big",
-       "because it is very big"
-      ]
+      "e": "GFJUSRcbOlcAEUAYSBkRRkMZRktbXApLQxJcDAMbVBAPUg8wD1AMEgoDFR1ISwESARlSSQEbGlcAEUAYSBkRRkMZRktbXApLQxJcDA9kBQ=="
      },
      {
       "q": "What is at the top of the mountain?",
-      "ans": "There is snow and ice.",
-      "alts": [
-       "snow and ice",
-       "snow"
-      ]
+      "e": "GFJUSRcbLFoGAlBLREpYQQ0fQktMVxwSChNQRQ8VWl5BSm5JXlcXRUMRWw8NUBtXQVwXGENWDxA+DQ=="
      }
-    ]
+    ],
+    "se": "GFJBSRcbNV0WHkFLZlAUWw4RWwFMSxcSCgMVH0VcWEYCHFkOXk1YXwwFWx9MUBYSCh4VKktLEVECXhUmQkwWRkM7XAdEVBlcCRFHBA1QCxIOEVEODVYeEhcYRw5IGQ5dDxNUBUJcCxxDOUFLREpYVgoWUwJOTBRGQwRaS05VEV8BUFcOTlgNQQZQXB8NUAsSFRVHEg1bEVVNUHwfDVEZQUMcWh9eGRdUQxRcDUtcClcNBBUOTlYLSxAEUAZeF1h7F1BGH0xLDEFDGVtLWVEdEgsfQUtKSxlBEBxUBUkXWHQCAkEDSEtYRxNcFR9FXApXQxFHDg1NCl0TGVYKQRkKUwoeUwRfXAtGEFwVCkNdWFMXUEEDSBkMXRNQQQNISx0SCgMVGENWDxICHlFLRFodHEEN"
    },
    {
     "t": "box",
@@ -3338,19 +3014,19 @@ const EXAMS = [
     "items": [
      {
       "n": 1,
-      "ans": "ecosystem"
+      "e": "GFJUSRcbHVEMA0wYWVwVEB4="
      },
      {
       "n": 2,
-      "ans": "custard"
+      "e": "GFJUSRcbG0cQBFQZSRsF"
      },
      {
       "n": 3,
-      "ans": "survive"
+      "e": "GFJUSRcbC0cRBlwdSBsF"
      },
      {
       "n": 4,
-      "ans": "cut down"
+      "e": "GFJUSRcbG0cXUFEEWldaTw=="
      }
     ]
    },
@@ -3369,7 +3045,7 @@ const EXAMS = [
        "Mangrove forests",
        "Global warming"
       ],
-      "ans": 2
+      "e": "GFJUSRcLBQ=="
      },
      {
       "q": "The opposite of the word \"thick\" is ................. .",
@@ -3379,7 +3055,7 @@ const EXAMS = [
        "amazing",
        "important"
       ],
-      "ans": 0
+      "e": "GFJUSRcJBQ=="
      }
     ]
    },
@@ -3392,27 +3068,15 @@ const EXAMS = [
     "items": [
      {
       "q": "How do the little fish protect themselves?",
-      "ans": "They swim in the shallow water among the roots, so bigger fish can't catch them.",
-      "alts": [
-       "they swim in the shallow water among the roots",
-       "the roots protect them",
-       "they hide among the roots"
-      ]
+      "e": "GFJUSRcbLFoGCRUYWlAVEgoeFR9FXFhBCxFZB0JOWEUCBFAZDVgVXQ0XFR9FXFhADB9BGAEZC11DElwMSlwKEgUZRgMNWhlcRAQVCExNG1pDBF0OQBdaHkEcF1F2GwxaBgkVGFpQFRIKHhUfRVxYQQsRWQdCTlhFAgRQGQ1YFV0NFxUfRVxYQAwfQRgPFVpGCxUVGUJWDEFDAEcEWVwbRkMEXQ5AG1QQFxhQEg1REVYGUFQGQlcfEhcYUEtfVhdGEFJoFg=="
      },
      {
       "q": "Why are the mangrove trees' roots amazing?",
-      "ans": "Because they grow high out of the water to help them get oxygen.",
-      "alts": [
-       "they grow high out of the water to help them get oxygen",
-       "to help them get oxygen"
-      ]
+      "e": "GFJUSRcbOlcAEUAYSBkMWgYJFQxfVg8SCxlSAw1WDUZDH1NLWVEdEhQRQQ5fGQxdQxhQB10ZDFoGHRUMSE1YXRsJUg5DF1oeQRwXUXYbDFoGCRUMX1YPEgsZUgMNVg1GQx9TS1lRHRIUEUEOXxkMXUMYUAddGQxaBh0VDEhNWF0bCVIOQxtUEBcfFQNIVQgSFxhQBg1eHUZDH00SSlwWED4N"
      },
      {
       "q": "When did they visit Nabq National Park?",
-      "ans": "Last week.",
-      "alts": [
-       "last week"
-      ]
+      "e": "GFJUSRcbNFMQBBUcSFwTHEFcFwcPAyMQDxFGHw1OHVcIUmgW"
      }
     ]
    },
@@ -3424,11 +3088,11 @@ const EXAMS = [
     "items": [
      {
       "q": "Jubari was born in Wadi el Gemal.",
-      "ans": "T"
+      "e": "GFJUSRcbLBAe"
      },
      {
       "q": "The crocodile was friendly to Jubari.",
-      "ans": "F"
+      "e": "GFJUSRcbPhAe"
      }
     ]
    },
@@ -3445,7 +3109,7 @@ const EXAMS = [
        "poet",
        "poetry"
       ],
-      "ans": 1
+      "e": "GFJUSRcIBQ=="
      },
      {
       "q": "We use [letters - numbers - pictures] to show a rhyme scheme.",
@@ -3454,7 +3118,7 @@ const EXAMS = [
        "numbers",
        "pictures"
       ],
-      "ans": 0
+      "e": "GFJUSRcJBQ=="
      },
      {
       "q": "Making things sound like people is called [rhyme - poet - personification].",
@@ -3463,7 +3127,7 @@ const EXAMS = [
        "poet",
        "personification"
       ],
-      "ans": 2
+      "e": "GFJUSRcLBQ=="
      }
     ]
    },
@@ -3481,7 +3145,7 @@ const EXAMS = [
        "helpful",
        "helped"
       ],
-      "ans": 2
+      "e": "GFJUSRcLBQ=="
      },
      {
       "q": "................. we take some photos of the lion?",
@@ -3491,7 +3155,7 @@ const EXAMS = [
        "Is",
        "Can"
       ],
-      "ans": 3
+      "e": "GFJUSRcKBQ=="
      },
      {
       "q": "Our heart is very important, ................. we have to keep it healthy.",
@@ -3501,7 +3165,7 @@ const EXAMS = [
        "because",
        "but"
       ],
-      "ans": 1
+      "e": "GFJUSRcIBQ=="
      },
      {
       "q": "This is the store ................. we buy sweets and candies.",
@@ -3511,7 +3175,7 @@ const EXAMS = [
        "which",
        "who"
       ],
-      "ans": 0
+      "e": "GFJUSRcJBQ=="
      }
     ]
    },
@@ -3529,7 +3193,7 @@ const EXAMS = [
        "the Amazon",
        "?"
       ],
-      "ans": "Where is the Amazon rainforest ?"
+      "e": "GFJUSRcbL1oGAlBLREpYRgsVFSpAWAJdDVBHCkRXHl0RFUYfDQZaTw=="
      },
      {
       "words": [
@@ -3540,7 +3204,7 @@ const EXAMS = [
        "We",
        "."
       ],
-      "ans": "We get vitamin D from sunlight ."
+      "e": "GFJUSRcbL1dDF1AfDU8RRgIdXAUNfVhUER9YS15MFl4KF10fDRdaTw=="
      }
     ]
    },
@@ -3577,43 +3241,25 @@ const EXAMS = [
     "ar": "استمع وأجب عن الأسئلة",
     "en": "Listen and answer the questions",
     "marks": 4,
-    "script": "I am Amir. My favorite subject is science. Mr. Tarek is our science teacher. Yesterday, he gave us some information about gravity. Gravity is the pull force that brings objects towards the Earth. Gravity keeps people from flying up into space.",
     "items": [
      {
       "q": "What is Amir's favorite subject?",
-      "ans": "Science.",
-      "alts": [
-       "science",
-       "his favorite subject is science"
-      ]
+      "e": "GFJUSRcbK1EKFVsISBdaHkEcF1F2GwtRChVbCEgbVBALGUZLS1gOXREZQQ4NSg1QCRVWHw1QCxIQE1wOQ1odED4N"
      },
      {
       "q": "Who is Amir's science teacher?",
-      "ans": "Mr. Tarek.",
-      "alts": [
-       "mr tarek",
-       "tarek",
-       "mr. tarek"
-      ]
+      "e": "GFJUSRcbNUBNUGEKX1wTHEFcFwcPAyMQDgIVH0xLHVlBXBcfTEsdWUFcFwZfF1hGAgJQAA9kBQ=="
      },
      {
       "q": "What is gravity?",
-      "ans": "It is the pull force that brings objects towards the Earth.",
-      "alts": [
-       "the pull force that brings objects towards the earth",
-       "a pull force",
-       "the pull force"
-      ]
+      "e": "GFJUSRcbMUZDGUZLWVEdEhMFWQcNXxdAABUVH0VYDBIBAlwFSkpYXQEaUAhZSlhGDAdUGUlKWEYLFRUuTEsMWk1SGUlBG0JpQQRdDg1JDV4PUFMEX1odEhcYVB8NWwpbDRdGS0JbElcABEZLWVYPUxEURktZUR0SBhFHH0UbVBACUEUeQVVYVAwCVg4PFVpGCxUVG1hVFBIFH0cISBslTw=="
      },
      {
       "q": "What does gravity keep people from doing?",
-      "ans": "It keeps people from flying up into space.",
-      "alts": [
-       "flying up into space",
-       "it keeps people from flying up into space"
-      ]
+      "e": "GFJUSRcbMUZDG1AOXUpYQgYfRQdIGR5ADB0VDUFAEVwEUEAbDVAWRgxQRhtMWh0cQVwXBw8DIxAFHEwCQ15YRxNQXAVZVlhBExFWDg8VWlsXUF4OSEkLEhMVWhtBXFhUER9YS0tVAVsNFxUeXRkRXBcfFRhdWBtXQS1I"
      }
-    ]
+    ],
+    "se": "GFJBSRcbMRICHRUqQFAKHEM9TEtLWA5dERlBDg1KDVAJFVYfDVALEhATXA5DWh0cQz1HRQ1tGUAGGxUCXhkXRxFQRghEXBZRBlBBDkxaEFcRXhUySEoMVxEUVBIBGRBXQxdUHUgZDUFDA1oGSBkRXAUfRwZMTRFdDVBUCUJMDBIEAlQdRE0BHEM3RwpbUAxLQxlGS1lRHRITBVkHDV8XQAAVFR9FWAwSAQJcBUpKWF0BGlAIWUpYRgwHVBlJSlhGCxUVLkxLDFpNUHIZTE8RRhpQXg5ISQsSExVaG0FcWFQRH1hLS1UBWw0XFR5dGRFcFx8VGF1YG1dNUkg="
    },
    {
     "t": "box",
@@ -3630,19 +3276,19 @@ const EXAMS = [
     "items": [
      {
       "n": 1,
-      "ans": "trip"
+      "e": "GFJUSRcbDEAKABcW"
      },
      {
       "n": 2,
-      "ans": "waterfalls"
+      "e": "GFJUSRcbD1MXFUcNTFUUQUEN"
      },
      {
       "n": 3,
-      "ans": "How"
+      "e": "GFJUSRcbMF0UUkg="
      },
      {
       "n": 4,
-      "ans": "oasis"
+      "e": "GFJUSRcbF1MQGUZJUA=="
      }
     ]
    },
@@ -3661,7 +3307,7 @@ const EXAMS = [
        "Healthy food",
        "Natural resources"
       ],
-      "ans": 3
+      "e": "GFJUSRcKBQ=="
      },
      {
       "q": "Solar energy is a ................. resource.",
@@ -3671,7 +3317,7 @@ const EXAMS = [
        "harmful",
        "man-made"
       ],
-      "ans": 1
+      "e": "GFJUSRcIBQ=="
      }
     ]
    },
@@ -3684,28 +3330,15 @@ const EXAMS = [
     "items": [
      {
       "q": "What is a mine?",
-      "ans": "A mine is a place where we get raw materials from the ground.",
-      "alts": [
-       "a place where we get raw materials from the ground",
-       "a place where we get raw materials"
-      ]
+      "e": "GFJUSRcbORIOGVsODVALEgJQRQdMWh0SFBhQGUgZD1dDF1AfDUsZRUMdVB9ISxFTDwMVDV9WFRIXGFBLSksXRw0UG0kBGxQQWSsXCg1JFFMAFRUcRVwKV0MHUEtKXAwSERFCS0BYDFcRGVQHXhkeQAwdFR9FXFhVER9ABUkbVBACUEUHTFodEhQYUBlIGQ9XQxdQHw1LGUVDHVQfSEsRUw8DFzZQ"
      },
      {
       "q": "What happens when we burn fossil fuels?",
-      "ans": "They are gone forever.",
-      "alts": [
-       "they are gone forever",
-       "they are gone",
-       "gone forever"
-      ]
+      "e": "GFJUSRcbLFoGCRUKX1xYVQweUEtLVgpXFRVHRQ8VWl5BSm5JWVEdS0MRRw4NXhdcBlBTBF9cDlcRUhlJWVEdS0MRRw4NXhdcBlIZSUpWFldDFloZSE8dQEEtSA=="
      },
      {
       "q": "What are the two types of resources?",
-      "ans": "Renewable and non-renewable resources.",
-      "alts": [
-       "renewable and non-renewable",
-       "renewable and non renewable resources"
-      ]
+      "e": "GFJUSRcbKlcNFUIKT1UdEgIeUUtDVhYfERVbDlpYGl4GUEcOXlYNQAAVRkUPFVpeQUpuSV9cFlcUEVcHSBkZXAdQWwRDFApXDRVCCk9VHRBPUkcOQ1wPUwEcUEtMVxwSDR9bS19cFlcUEVcHSBkKVxAfQBlOXAsQPg0="
      }
     ]
    },
@@ -3717,11 +3350,11 @@ const EXAMS = [
     "items": [
      {
       "q": "Gebel Elba is the home of the Nubian ibex.",
-      "ans": "T"
+      "e": "GFJUSRcbLBAe"
      },
      {
       "q": "Lake Nasser is a man-made lake.",
-      "ans": "T"
+      "e": "GFJUSRcbLBAe"
      }
     ]
    },
@@ -3738,7 +3371,7 @@ const EXAMS = [
        "poem",
        "metaphor"
       ],
-      "ans": 2
+      "e": "GFJUSRcLBQ=="
      },
      {
       "q": "The word \"hill\" rhymes with [slow - go - still].",
@@ -3747,7 +3380,7 @@ const EXAMS = [
        "go",
        "still"
       ],
-      "ans": 2
+      "e": "GFJUSRcLBQ=="
      },
      {
       "q": "\"Life is a journey\" is an example of a [metaphor - rhyme - question].",
@@ -3756,7 +3389,7 @@ const EXAMS = [
        "rhyme",
        "question"
       ],
-      "ans": 0
+      "e": "GFJUSRcJBQ=="
      }
     ]
    },
@@ -3774,7 +3407,7 @@ const EXAMS = [
        "say",
        "tells"
       ],
-      "ans": 0
+      "e": "GFJUSRcJBQ=="
      },
      {
       "q": "Younis said that he ................. get a medal in the race.",
@@ -3784,7 +3417,7 @@ const EXAMS = [
        "could",
        "may"
       ],
-      "ans": 2
+      "e": "GFJUSRcLBQ=="
      },
      {
       "q": "I will have a lot of money if I ................. my car.",
@@ -3794,7 +3427,7 @@ const EXAMS = [
        "sold",
        "sell"
       ],
-      "ans": 3
+      "e": "GFJUSRcKBQ=="
      },
      {
       "q": "If he ................. more time, he would read more books.",
@@ -3804,7 +3437,7 @@ const EXAMS = [
        "have",
        "had"
       ],
-      "ans": 3
+      "e": "GFJUSRcKBQ=="
      }
     ]
    },
@@ -3824,7 +3457,7 @@ const EXAMS = [
        "and",
        "?"
       ],
-      "ans": "What's the difference between coal and gas ?"
+      "e": "GFJUSRcbL1oCBBIYDU0QV0MUXA1LXApXDRNQS09cDEUGFVtLTlYZXkMRWw8NXhlBQ08XFg=="
      },
      {
       "words": [
@@ -3836,7 +3469,7 @@ const EXAMS = [
        "went",
        "."
       ],
-      "ans": "We went to Marsa Alam for a holiday ."
+      "e": "GFJUSRcbL1dDB1AFWRkMXUM9VBleWFhzDxFYS0tWChICUF0EQVAcUxpQG0lQ"
      }
     ]
    },
@@ -3873,44 +3506,25 @@ const EXAMS = [
     "ar": "استمع وأجب عن الأسئلة",
     "en": "Listen and answer the questions",
     "marks": 4,
-    "script": "I am Tarek. Nora is my sister. She is twenty years old. She is interested in dinosaurs. Last Friday, she visited the Egyptian Geological Museum. She saw big dinosaur skeletons.",
     "items": [
      {
       "q": "Who is Nora?",
-      "ans": "She is Tarek's sister.",
-      "alts": [
-       "tarek's sister",
-       "tareks sister",
-       "his sister"
-      ]
+      "e": "GFJUSRcbK1oGUFwYDW0ZQAYbEhgNShFBFxVHRQ8VWl5BSm5JWVgKVwhXRkteUAtGBgIXRw9NGUAGG0ZLXlALRgYCF0cPURFBQwNcGFlcChA+DQ=="
      },
      {
       "q": "How old is Nora?",
-      "ans": "She is twenty years old.",
-      "alts": [
-       "twenty",
-       "20",
-       "twenty years old"
-      ]
+      "e": "GFJUSRcbK1oGUFwYDU0PVw0ETEtUXBlAEFBaB0kXWh5BHBdRdhsMRQYeQRIPFVoAU1IZSVlOHVwXCRUSSFgKQUMfWQ8PZAU="
      },
      {
       "q": "What is Nora interested in?",
-      "ans": "She is interested in dinosaurs.",
-      "alts": [
-       "dinosaurs",
-       "she is interested in dinosaurs"
-      ]
+      "e": "GFJUSRcbK1oGUFwYDVAWRgYCUBhZXBwSCh4VD0RXF0ECBUcYAxtUEA9SDzAPXRFcDANUHl9KWh5BA10ODVALEgoeQQ5fXAtGBhQVAkMZHFsNH0YKWEsLED4N"
      },
      {
       "q": "What did she see at the museum?",
-      "ans": "She saw big dinosaur skeletons.",
-      "alts": [
-       "big dinosaur skeletons",
-       "dinosaur skeletons",
-       "skeletons"
-      ]
+      "e": "GFJUSRcbK1oGUEYKWhkaWwRQUQJDVgtTFgIVGEZcFFcXH1sYAxtUEA9SDzAPWxFVQxRcBUJKGUcRUEYASFUdRgweRkkBGxxbDR9GClhLWEEIFVkOWVYWQUFcFxhGXBRXFx9bGA9kBQ=="
      }
-    ]
+    ],
+    "se": "GFJBSRcbMRICHRU/TEsdWU1QewRfWFhbEFBYEg1KEUEXFUdFDWoQV0MZRktZTh1cFwkVEkhYCkFDH1kPAxkrWgZQXBgNUBZGBgJQGFlcHBIKHhUPRFcXQQIFRxgDGTRTEAQVLV9QHFMaXBUYRVxYRAoDXB9IXVhGCxUVLkpACEYKEVtLalwXXgwXXAhMVVh/FgNQHkAXWGELFRUYTE5YUAoXFQ9EVxdBAgVHS15SHV4GBFoFXhdaTw=="
    },
    {
     "t": "box",
@@ -3927,19 +3541,19 @@ const EXAMS = [
     "items": [
      {
       "n": 1,
-      "ans": "Wadi el Gemal"
+      "e": "GFJUSRcbL1MHGRUOQRk/Vw4RWUlQ"
      },
      {
       "n": 2,
-      "ans": "Subira"
+      "e": "GFJUSRcbK0cBGUcKD0Q="
      },
      {
       "n": 3,
-      "ans": "daffodil"
+      "e": "GFJUSRcbHFMFFloPRFVaTw=="
      },
      {
       "n": 4,
-      "ans": "seeds"
+      "e": "GFJUSRcbC1cGFEZJUA=="
      }
     ]
    },
@@ -3956,7 +3570,7 @@ const EXAMS = [
        "metaphor",
        "personification"
       ],
-      "ans": 1
+      "e": "GFJUSRcIBQ=="
      },
      {
       "q": "\"The sky puts on its winter coat\". This is an example of [personification - rhyme - repetition].",
@@ -3965,7 +3579,7 @@ const EXAMS = [
        "rhyme",
        "repetition"
       ],
-      "ans": 0
+      "e": "GFJUSRcJBQ=="
      }
     ]
    },
@@ -3977,28 +3591,15 @@ const EXAMS = [
     "items": [
      {
       "q": "Where was Jubari born?",
-      "ans": "In Wadi el Gemal in Egypt's Eastern desert.",
-      "alts": [
-       "wadi el gemal",
-       "in wadi el gemal",
-       "wadi el gemal in egypt's eastern desert"
-      ]
+      "e": "GFJUSRcbMVxDJ1QPRBkdXkM3UAZMVVhbDVBwDFRJDBUQUHAKXk0dQA1QUQ5eXApGTVIZSUEbQmlBB1QPRBkdXkMXUAZMVVoeQRlbS1pYHFtDFVlLSlwVUw9SGUlaWBxbQxVZS0pcFVMPUFwFDVwfSxMEEhgNXBlBFxVHBQ1dHUEGAkFJcEQ="
      },
      {
       "q": "Why did Jubari run home from Lake Nasser?",
-      "ans": "Because the crocodile was too dangerous.",
-      "alts": [
-       "the crocodile was too dangerous",
-       "because the crocodile was dangerous"
-      ]
+      "e": "GFJUSRcbOlcAEUAYSBkMWgZQVhlCWhdWChxQS1pYCxIXH1pLSVgWVQYCWh5eF1oeQRwXUXYbDFoGUFYZQloXVgocUEtaWAsSFx9aS0lYFlUGAloeXhtUEAEVVgpYSh0SFxhQS05LF1EMFFwHSBkPUxBQUQpDXh1ADAVGSXBE"
      },
      {
       "q": "What did Jubari's mother teach him about animals with big teeth?",
-      "ans": "She taught him not to stay near animals with big teeth.",
-      "alts": [
-       "not to stay near animals with big teeth",
-       "she taught him not to stay near them"
-      ]
+      "e": "GFJUSRcbK1oGUEEKWF4QRkMYXAYNVxdGQwRaS15NGUtDHlAKXxkZXAodVAdeGQ9bFxgVCUReWEYGFUEDAxtUEA9SDzAPVxdGQwRaS15NGUtDHlAKXxkZXAodVAdeGQ9bFxgVCUReWEYGFUEDDxVaQQsVFR9MTB9aF1BdAkAZFl0XUEEEDUoMUxpQWw5MS1hGCxVYSXBE"
      }
     ]
    },
@@ -4010,11 +3611,11 @@ const EXAMS = [
     "items": [
      {
       "q": "The dugong lives in the mangrove forest by the Red Sea.",
-      "ans": "T"
+      "e": "GFJUSRcbLBAe"
      },
      {
       "q": "Jubari found the Wadi of the Gazelles.",
-      "ans": "F"
+      "e": "GFJUSRcbPhAe"
      }
     ]
    },
@@ -4031,7 +3632,7 @@ const EXAMS = [
        "same",
        "different"
       ],
-      "ans": 1
+      "e": "GFJUSRcIBQ=="
      },
      {
       "q": "The words \"slow\" and \"go\" [rhyme - repeat - stop].",
@@ -4040,7 +3641,7 @@ const EXAMS = [
        "repeat",
        "stop"
       ],
-      "ans": 0
+      "e": "GFJUSRcJBQ=="
      },
      {
       "q": "The word \"blow\" means [air - water - oil] moving with speed or force.",
@@ -4049,7 +3650,7 @@ const EXAMS = [
        "water",
        "oil"
       ],
-      "ans": 0
+      "e": "GFJUSRcJBQ=="
      }
     ]
    },
@@ -4067,7 +3668,7 @@ const EXAMS = [
        "aren't",
        "didn't"
       ],
-      "ans": 0
+      "e": "GFJUSRcJBQ=="
      },
      {
       "q": "You don't like horror movies, ................. you?",
@@ -4077,7 +3678,7 @@ const EXAMS = [
        "are",
        "have"
       ],
-      "ans": 1
+      "e": "GFJUSRcIBQ=="
      },
      {
       "q": "They will wash the car, ................. ?",
@@ -4087,7 +3688,7 @@ const EXAMS = [
        "won't they",
        "they will"
       ],
-      "ans": 2
+      "e": "GFJUSRcLBQ=="
      },
      {
       "q": "I am a doctor, ................. ?",
@@ -4097,7 +3698,7 @@ const EXAMS = [
        "doesn't she",
        "don't they"
       ],
-      "ans": 0
+      "e": "GFJUSRcJBQ=="
      }
     ]
    },
@@ -4117,7 +3718,7 @@ const EXAMS = [
        "like",
        "?"
       ],
-      "ans": "Would you like to be an inventor ?"
+      "e": "GFJUSRcbL10WHFFLVFYNEg8ZXg4NTRcSARUVCkMZEVwVFVsfQktYDUEN"
      },
      {
       "words": [
@@ -4129,7 +3730,7 @@ const EXAMS = [
        "the hill",
        "."
       ],
-      "ans": "Mazen cycles up and down the hill quickly ."
+      "e": "GFJUSRcbNVMZFVtLTkAbXgYDFR5dGRlcB1BRBFpXWEYLFRUDRFUUEhIFXAhGVQESTVJI"
      }
     ]
    },
@@ -4166,45 +3767,25 @@ const EXAMS = [
     "ar": "استمع وأجب عن الأسئلة",
     "en": "Listen and answer the questions",
     "marks": 4,
-    "script": "Omar was ten years old. He worked on his father's farm. Every day that summer, he saw a man walk through the field towards a tower. The man was old but looked strong. One day, Omar decided to talk to the man. He asked him about his work. He discovered that the man was an inventor.",
     "items": [
      {
       "q": "How old was Omar?",
-      "ans": "He was ten years old.",
-      "alts": [
-       "ten",
-       "10",
-       "ten years old"
-      ]
+      "e": "GFJUSRcbMFdDB1QYDU0dXEMJUApfSlhdDxQbSQEbFBBZKxcfSFdaHkFBBUkBGwxXDVBMDkxLCxIMHFFJcEQ="
      },
      {
       "q": "Where did Omar work?",
-      "ans": "He worked on his father's farm.",
-      "alts": [
-       "on his father's farm",
-       "his father's farm",
-       "the farm"
-      ]
+      "e": "GFJUSRcbMFdDB1oZRlwcEgweFQNESlhUAgRdDl8eCxIFEUcGAxtUEA9SDzAPVhYSCxlGS0tYDFoGAhIYDV8ZQA5SGUlFUAsSBRFBA0hLX0FDFlQZQBtUEBcYUEtLWApfQS1I"
      },
      {
       "q": "What did the man look like?",
-      "ans": "He was old but looked strong.",
-      "alts": [
-       "old but strong",
-       "old but looked strong",
-       "he was old but strong"
-      ]
+      "e": "GFJUSRcbMFdDB1QYDVYUVkMSQB8NVRddCBVRS15NCl0NFxtJARsUEFkrFwRBXVhQFgQVGFlLF1wEUhlJQlUcEgEFQUtBVhdZBhQVGFlLF1wEUhlJRVxYRQIDFQRBXVhQFgQVGFlLF1wEUmgW"
      },
      {
       "q": "What did Omar discover about the man?",
-      "ans": "He discovered that the man was an inventor.",
-      "alts": [
-       "he was an inventor",
-       "an inventor",
-       "the man was an inventor"
-      ]
+      "e": "GFJUSRcbMFdDFFwYTlYOVxEVUUtZURlGQwRdDg1UGVxDB1QYDVgWEgoeQw5DTRdATVIZSUEbQmlBGFBLWlgLEgIeFQJDTx1cFx9HSQEbGVxDGVsdSFcMXRFSGUlZUR0SDhFbS1pYCxICHhUCQ08dXBcfR0lwRA=="
      }
-    ]
+    ],
+    "se": "GFJBSRcbN18CAhUcTEpYRgYeFRJIWApBQx9ZDwMZMFdDB1oZRlwcEgweFQNESlhUAgRdDl8eCxIFEUcGAxk9RAYCTEtJWAESFxhUHw1KDV8OFUdHDVEdEhARQktMGRVTDVBCCkFSWEYLAloeSlFYRgsVFQ1EXBRWQwRaHExLHEFDERUfQk4dQE1QYQNIGRVTDVBCCl4ZF14HUFceWRkUXQwbUA8NSgxADB5SRQ12FldDFFQSARk3XwICFQ9IWhFWBhQVH0IZDFMPGxUfQhkMWgZQWApDF1h6BlBUGEZcHBILGVhLTFsXRxdQXQJeGQ9dERsbS2VcWFYKA1YEW1wKVwdQQQNMTVhGCxUVBkxXWEUCAxUKQxkRXBUVWx9CS1YQHg=="
    },
    {
     "t": "box",
@@ -4221,19 +3802,19 @@ const EXAMS = [
     "items": [
      {
       "n": 1,
-      "ans": "volcano"
+      "e": "GFJUSRcbDl0PE1QFQhsF"
      },
      {
       "n": 2,
-      "ans": "fire"
+      "e": "GFJUSRcbHlsRFRcW"
      },
      {
       "n": 3,
-      "ans": "safe"
+      "e": "GFJUSRcbC1MFFRcW"
      },
      {
       "n": 4,
-      "ans": "plants"
+      "e": "GFJUSRcbCF4CHkEYD0Q="
      }
     ]
    },
@@ -4252,7 +3833,7 @@ const EXAMS = [
        "different homes",
        "delivery"
       ],
-      "ans": 1
+      "e": "GFJUSRcIBQ=="
      },
      {
       "q": "The opposite of the word \"wrong\" is ................. .",
@@ -4262,7 +3843,7 @@ const EXAMS = [
        "long",
        "cheap"
       ],
-      "ans": 0
+      "e": "GFJUSRcJBQ=="
      }
     ]
    },
@@ -4275,29 +3856,15 @@ const EXAMS = [
     "items": [
      {
       "q": "Why do some people like online shopping?",
-      "ans": "Because it saves time and they have more choices online.",
-      "alts": [
-       "it saves time and they have more choices online",
-       "because it saves time"
-      ]
+      "e": "GFJUSRcbOlcAEUAYSBkRRkMDVB1ISlhGCh1QS0xXHBIXGFASDVEZRAZQWARfXFhRCx9cCEhKWF0NHFwFSBdaHkEcF1F2GxFGQwNUHUhKWEYKHVBLTFccEhcYUBINURlEBlBYBF9cWFELH1wISEpYXQ0cXAVIG1QQARVWClhKHRIKBBUYTE8dQUMEXAZIGyVP"
      },
      {
       "q": "Can you do shopping at home?",
-      "ans": "Yes, I can.",
-      "alts": [
-       "yes",
-       "yes i can",
-       "yes you can"
-      ]
+      "e": "GFJUSRcbIVcQXBUiDVoZXE1SGUlBG0JpQQlQGA8VWksGAxUCDVoZXEFcFxJISlhLDAUVCExXWm8e"
      },
      {
       "q": "What do you think of online shopping?",
-      "ans": "I think it is important. It has some advantages and disadvantages.",
-      "alts": [
-       "it is important",
-       "it has some advantages and disadvantages",
-       "i think it is important"
-      ]
+      "e": "GFJUSRcbMRIXGFwFRhkRRkMZRktEVAhdEQRUBVkXWHsXUF0KXhkLXQ4VFQpJTxlcFxFSDl4ZGVwHUFECXlgcRAIeQQpKXAscQVwXBw8DIxAKBBUCXhkRXxMfRx9MVwwQT1JcHw1RGUFDA1oGSBkZVhURWx9MXh1BQxFbDw1dEUECFEMKQ00ZVQYDF0cPUFhGCxlbAA1QDBIKAxUCQEkXQBcRWx8PZAU="
      }
     ]
    },
@@ -4309,11 +3876,11 @@ const EXAMS = [
     "items": [
      {
       "q": "Wadi el Gemal is the perfect place for gazelles.",
-      "ans": "T"
+      "e": "GFJUSRcbLBAe"
      },
      {
       "q": "The turtle's eggs were in the sand.",
-      "ans": "T"
+      "e": "GFJUSRcbLBAe"
      }
     ]
    },
@@ -4330,7 +3897,7 @@ const EXAMS = [
        "personification",
        "words"
       ],
-      "ans": 0
+      "e": "GFJUSRcJBQ=="
      },
      {
       "q": "A poet uses [music - words - signs] to make things sound like people.",
@@ -4339,7 +3906,7 @@ const EXAMS = [
        "words",
        "signs"
       ],
-      "ans": 1
+      "e": "GFJUSRcIBQ=="
      },
      {
       "q": "If the pattern is different, the poem doesn't have a [regular - short - long] rhyming scheme.",
@@ -4348,7 +3915,7 @@ const EXAMS = [
        "short",
        "long"
       ],
-      "ans": 0
+      "e": "GFJUSRcJBQ=="
      }
     ]
    },
@@ -4366,7 +3933,7 @@ const EXAMS = [
        "weren't visiting",
        "don't visit"
       ],
-      "ans": 0
+      "e": "GFJUSRcJBQ=="
      },
      {
       "q": "Have they ................. their lunch yet?",
@@ -4376,7 +3943,7 @@ const EXAMS = [
        "ate",
        "eaten"
       ],
-      "ans": 3
+      "e": "GFJUSRcKBQ=="
      },
      {
       "q": "They played football ................. week.",
@@ -4386,7 +3953,7 @@ const EXAMS = [
        "for",
        "since"
       ],
-      "ans": 1
+      "e": "GFJUSRcIBQ=="
      },
      {
       "q": "Have you traveled to Aswan? - Yes, I ................. .",
@@ -4396,7 +3963,7 @@ const EXAMS = [
        "have",
        "am"
       ],
-      "ans": 2
+      "e": "GFJUSRcLBQ=="
      }
     ]
    },
@@ -4417,7 +3984,7 @@ const EXAMS = [
        "to",
        "?"
       ],
-      "ans": "Which places would you like to visit ?"
+      "e": "GFJUSRcbL1oKE11LXVUZUQYDFRxCTBRWQwlaHg1VEVkGUEEEDU8RQQoEFVQPRA=="
      },
      {
       "words": [
@@ -4427,7 +3994,7 @@ const EXAMS = [
        "very",
        "."
       ],
-      "ans": "The wind was very strong ."
+      "e": "GFJUSRcbLFoGUEICQ11YRQIDFR1ISwESEARHBENeWBxBDQ=="
      }
     ]
    },
@@ -4453,6 +4020,24 @@ const EXAMS = [
   ]
  }
 ];
+/* ===== مفاتيح الإجابة مش نص صريح — بتتفك في الذاكرة وقت التشغيل ===== */
+const AK5="cp5k-9x2";
+function _b64u5(v){
+  const raw=atob(v), out=new Uint8Array(raw.length);
+  for(let i=0;i<raw.length;i++) out[i]=raw.charCodeAt(i) ^ AK5.charCodeAt(i%AK5.length);
+  let str=""; for(let i=0;i<out.length;i++) str+="%"+("0"+out[i].toString(16)).slice(-2);
+  try{ return decodeURIComponent(str); }catch(e){ return ""; }
+}
+function _dec5(v){ try{ return JSON.parse(_b64u5(v)); }catch(e){ return null; } }
+EXAMS.forEach(ex=>{
+  ex.sections.forEach(sec=>{
+    if(sec.se){ const d=_dec5(sec.se); if(d&&d.t) sec.script=d.t; delete sec.se; }
+    sec.items.forEach(it=>{
+      if(it.e){ const d=_dec5(it.e); if(d){ if(d.a!==undefined) it.ans=d.a; if(d.l) it.alts=d.l; } delete it.e; }
+    });
+  });
+});
+
 
 </script>
 <script>
@@ -4673,7 +4258,8 @@ function quizScreen(){
   if(!state.revealed) state.revealed={};
   const revealed = !!state.revealed[cur.key];
   const curAns = (s.t==="order" && Array.isArray(val)) ? val.map(i=>it.words[i]).join(" ") : val;
-  const showAns = revealed && answerIsWrong(s, it, curAns);
+  const INSTANT = s.t==="mcq" || s.t==="tf" || s.t==="yn" || s.t==="order";
+  const showAns = INSTANT && revealed && answerIsWrong(s, it, curAns);
   const pct = Math.round((state.i)/items.length*100);
 
   let body = "";
@@ -4771,7 +4357,7 @@ function quizScreen(){
   const inp = $("#ans");
   if(inp){
     inp.addEventListener("input", e=>set(e.target.value));
-    if(s.t!=="copy") inp.addEventListener("keydown", e=>{ if(e.key==="Enter"){ e.preventDefault(); $("#next").click(); } });
+    /* Enter مبقاش بيسلّم السؤال — التسليم بزر «التالي» بس */
   }
   if($("#play")) $("#play").onclick = ()=>{
     const btn = $("#play"), sub = $("#playsub");
@@ -4811,7 +4397,7 @@ function quizScreen(){
   $("#next").onclick = ()=>{
     const rawAns = state.answers[cur.key];
     const plainAns = (s.t==="order" && Array.isArray(rawAns)) ? rawAns.map(i=>it.words[i]).join(" ") : rawAns;
-    if(!state.revealed[cur.key] && answerIsWrong(s, it, plainAns)){
+    if(INSTANT && !state.revealed[cur.key] && answerIsWrong(s, it, plainAns)){
       state.revealed[cur.key]=true; quizScreen(); window.scrollTo({top:0,behavior:"smooth"}); return;
     }
     if(state.i < items.length-1){ state.i++; quizScreen(); window.scrollTo({top:0,behavior:"smooth"}); }
@@ -4842,6 +4428,8 @@ function gradeExam(){
   const exam = examById(state.examId);
   let score=0, max=0, correctCount=0, total=0;
   const rows=[];
+  const written=[];
+  const WT={script:1,open:1,box:1,order:1,para:1};
   exam.sections.forEach((s,si)=>{
     let secScore=0;
     s.items.forEach((it,ii)=>{
@@ -4851,11 +4439,19 @@ function gradeExam(){
       const c = creditFor(it,s,v);
       secScore += c;
       total++; if(c>=itemMarks(s)-1e-9) correctCount++;
+      if(WT[s.t] && c < itemMarks(s)-1e-9){
+        let q = it.q || "";
+        if(s.t==="box") q = "الفراغ رقم " + ar(it.n||"") + (s.en ? (" — " + s.en) : "");
+        if(s.t==="para") q = "الفقرة: " + (s.topic||"");
+        const given = (v==null ? "" : String(v)).replace(/\s+/g," ").trim();
+        const right = (s.t==="para") ? "لازم تكتب 3 أو 4 جمل (حوالي 20 كلمة) وتستخدم الكلمات الإرشادية." : correctText(s,it);
+        written.push({ar:s.ar, t:s.t, q:q, given:given, right:right, got:Math.round(c*100)/100, full:itemMarks(s)});
+      }
     });
     max += s.marks; score += secScore;
     rows.push({ar:s.ar, got:Math.round(secScore*100)/100, max:s.marks});
   });
-  return {score:Math.round(score*100)/100, max, correct:correctCount, total, rows};
+  return {score:Math.round(score*100)/100, max, correct:correctCount, total, rows, written};
 }
 
 async function finishExam(){
@@ -4974,6 +4570,18 @@ function resultScreen(){
     <div class="breakdown">
       ${r.rows.map(x=>`<div class="brow"><b>${esc(x.ar)}</b><span class="m ${x.got<x.max?"bad":""}">${x.got} / ${x.max}</span></div>`).join("")}
     </div>
+    ${(r.written&&r.written.length)?`
+    <div class="rev">
+      <div class="revhead">📝 مراجعة الإجابات المكتوبة</div>
+      <div class="revsub">${ar(r.written.length)} سؤال محتاج مراجعة — دي إجابتك، وتحتها الإجابة الصح.</div>
+      ${r.written.map(w=>`
+        <div class="revrow">
+          <div class="revq">${esc(w.q)}</div>
+          <div class="revline"><span class="kbad">إجابتك</span><span class="vbad">${esc(w.given||"— مفيش إجابة —")}</span></div>
+          <div class="revline"><span class="kgood">الصح</span><span class="vgood">${esc(w.right)}</span></div>
+          <div class="revmark">${num(w.got)} / ${num(w.full)}</div>
+        </div>`).join("")}
+    </div>`:""}
     <div style="margin-top:16px" id="cardholder"></div>
     <div class="row2">
       <button class="btn gold sm" id="dl">⬇️ حمّل الكارت</button>
