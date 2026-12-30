@@ -4511,12 +4511,23 @@ function api(params){
 }
 
 /* ============ أدوات ============ */
+const NUMW={zero:0,one:1,two:2,three:3,four:4,five:5,six:6,seven:7,eight:8,nine:9,ten:10,
+  eleven:11,twelve:12,thirteen:13,fourteen:14,fifteen:15,sixteen:16,seventeen:17,eighteen:18,nineteen:19,
+  twenty:20,thirty:30,forty:40,fifty:50,sixty:60,seventy:70,eighty:80,ninety:90,hundred:100};
 function norm(s){
-  return String(s||"").toLowerCase()
-    .replace(/[\u2018\u2019\u201c\u201d]/g,"'")
-    .replace(/[\u2018\u2019\u201c\u201d']/g,"")
-    .replace(/[.,!?;:"]/g," ")
+  const t = String(s==null?"":s).toLowerCase()
+    .replace(/[\u2018\u2019\u201c\u201d\u02bc`\u00b4]/g,"")
+    .replace(/[\u2013\u2014\-_\/\\]/g," ")
+    .replace(/[.,!?;:"'\u061f\u060c\u061b()\[\]{}]/g," ")
     .replace(/\s+/g," ").trim();
+  const w = t.split(" "), out=[];
+  for(let i=0;i<w.length;i++){
+    const a=w[i], b=w[i+1];
+    if(a in NUMW && b in NUMW && NUMW[a]>=20 && NUMW[a]%10===0 && NUMW[b]<10){ out.push(String(NUMW[a]+NUMW[b])); i++; continue; }
+    if(a in NUMW){ out.push(String(NUMW[a])); continue; }
+    out.push(a);
+  }
+  return out.join(" ").trim();
 }
 function lev(a,b){
   a=norm(a); b=norm(b);
@@ -4555,8 +4566,8 @@ function openScore(it, val, full){
     }
     best = Math.max(best, lev(val, c) * 0.9);
   });
-  if(best >= 0.7) return full;
-  if(best >= 0.45) return Math.round(full*0.5*100)/100;
+  if(best >= 0.6) return full;
+  if(best >= 0.35) return Math.round(full*0.5*100)/100;
   return 0;
 }
 function paraScore(section, val, full){
@@ -4586,7 +4597,15 @@ function correct(it, section, val){
   if(section.t==="tf"||section.t==="yn"||section.t==="mcq") return String(val)===String(it.ans);
   if(section.t==="order") return norm(val)===norm(it.ans);
   if(section.t==="listen"||section.t==="letters") return norm(val)===norm(it.ans);
-  if(section.t==="box") return norm(val)===norm(it.ans) || (it.alt && norm(val)===norm(it.alt));
+  if(section.t==="box"){
+    const v = norm(val);
+    if(v === norm(it.ans)) return true;
+    const cands=[].concat(it.alt||[], it.alts||[]);
+    for(const c of cands){ if(c && v===norm(c)) return true; }
+    if(v && lev(val, it.ans) >= 0.85) return true;
+    for(const c of cands){ if(c && lev(val, c) >= 0.85) return true; }
+    return false;
+  }
   if(section.t==="copy") return lev(val,it.ans)>=0.999;
   return false;
 }
@@ -4795,7 +4814,6 @@ function quizScreen(){
     if(!state.revealed[cur.key] && answerIsWrong(s, it, plainAns)){
       state.revealed[cur.key]=true; quizScreen(); window.scrollTo({top:0,behavior:"smooth"}); return;
     }
-    if(s.t==="order"){ const a=state.answers[cur.key]; set(Array.isArray(a)?a.join(" "):""); }
     if(state.i < items.length-1){ state.i++; quizScreen(); window.scrollTo({top:0,behavior:"smooth"}); }
     else finishExam();
   };
