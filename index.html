@@ -4849,7 +4849,8 @@ async function finishExam(){
   state.result = r;
   resultScreen();
   // إرسال النتيجة للسيرفر (لوحة أعلى الدرجات + لينك الكارت)
-  if(API){
+  // القاعدة: الطلاب اللي جايبين أكتر من 25 من 30 بس هما اللي بيتضافوا للوحة
+  if(API && r.score*30 > 25*r.max){
     try{
       const res = await api({action:"save", name:r.name, exam:"cp5-"+r.examId, title:r.examTitle,
         score:r.score, max:r.max, correct:r.correct, total:r.total});
@@ -5027,7 +5028,7 @@ async function leaderboardScreen(examId){
         <div class="lbpanel-h"><span>الترتيب</span><span>الطالب</span><span>الدرجة</span></div>
         <div class="lboard" id="lb"><div class="empty"><span class="spin"></span> بجيب النتائج…</div></div>
       </div>
-      <div class="lbnote" id="lbnote">أعلى 20 محاولة · والاسم اللي الطالب بيكتبه هو اللي بيظهر هنا.</div>
+      <div class="lbnote" id="lbnote">الطلاب اللي جايبين أكتر من 25 من 30 بس · والاسم اللي الطالب بيكتبه هو اللي بيظهر هنا.</div>
       <button class="btn ghost" id="back">رجوع للامتحانات</button>
     </div>
   </div>`;
@@ -5038,7 +5039,7 @@ async function leaderboardScreen(examId){
     <div class="lbzero">
       <div class="lbzeroicon">★</div>
       <div class="lbrotitle">لسه مفيش نتائج</div>
-      <div class="lbrotext">كن أول واحد على اللوحة — امتحن وطلع كارتك.</div>
+      <div class="lbrotext">اللوحة بتعرض الطلاب اللي جايبين أكتر من 25 من 30 بس — امتحن وطلع كارتك.</div>
       <button class="btn" id="lbgo">ابدأ الامتحان</button>
     </div>`;
   const wireZero = ()=>{ const g=$("#lbgo"); if(g) g.onclick = ()=> startScreen(); };
@@ -5046,7 +5047,9 @@ async function leaderboardScreen(examId){
   const renderExam = (rows, ex)=>{
     rows = (rows||[]).filter(r=>{
       const k = String(r.name||"").trim().replace(/\s+/g," ").toLowerCase();
-      return k && k.indexOf("\u062a\u062c\u0631\u0628\u0629")<0 && k.indexOf("\u062a\u062c\u0631\u0628\u0647")<0 && k.indexOf("test")<0;
+      if(!k || k.indexOf("\u062a\u062c\u0631\u0628\u0629")>-1 || k.indexOf("\u062a\u062c\u0631\u0628\u0647")>-1 || k.indexOf("test")>-1) return false;
+      const sc = Number(r.score)||0, mx = Number(r.max)||30;
+      return sc*30 > 25*mx;
     });
     const mks = ex.sections.reduce((a,x)=>a+x.marks,0);
     head.innerHTML = `<b>${esc(ex.title)}</b><br><span class="lbunit">${esc(ex.unit||"")} · ${num(mks)} درجة</span>`;
@@ -5079,6 +5082,8 @@ async function leaderboardScreen(examId){
       if(!key) return;
       if(key.indexOf("تجربة")>-1 || key.indexOf("تجربه")>-1 || key.indexOf("test")>-1) return;
       if(String(r.id||"")==="rmy96wmuimi0q") return;
+      const sc0 = Number(r.score)||0, mx0 = Number(r.max)||30;
+      if(!(sc0*30 > 25*mx0)) return;
       const g = byName.get(key) || {name:nm, exams:{}};
       const id = String(r.exam||"");
       const sc = Number(r.score)||0, mx = Number(r.max)||30;
@@ -5120,7 +5125,7 @@ async function leaderboardScreen(examId){
     box.innerHTML = `<div class="empty"><span class="spin"></span> بجيب النتائج…</div>`;
     pod.innerHTML=""; pod.style.display="";
     const sel=$("#lbsel"); if(sel) sel.value = scope;
-    const note=$("#lbnote"); if(note) note.textContent = (scope==="all" ? "أعلى 20 طالب — مجموع كل الامتحانات" : "أعلى 10 نتائج في الامتحان ده") + " · والاسم اللي الطالب بيكتبه هو اللي بيظهر هنا.";
+    const note=$("#lbnote"); if(note) note.textContent = (scope==="all" ? "الطلاب اللي جايبين أكتر من 25 من 30 بس — مجموع كل الامتحانات" : "الطلاب اللي جايبين أكتر من 25 من 30 بس في الامتحان ده") + " · والاسم اللي الطالب بيكتبه هو اللي بيظهر هنا.";
     try{
       if(scope==="all"){
         const res = await api({action:"all"});
