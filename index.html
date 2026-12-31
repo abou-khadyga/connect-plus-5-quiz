@@ -76,6 +76,8 @@ input.name,.inp{
 .sect h3{margin:8px 0 2px;font-size:16px;color:var(--green)}
 .sect .en{font-size:12px;color:var(--muted);direction:ltr;text-align:right}
 .qbox{padding:10px 16px 18px}
+.readingbox{background:#fffdf7;border:1px solid var(--line);border-left:4px solid var(--gold);border-radius:14px;padding:12px 14px;margin:0 0 12px;font-size:15.5px;line-height:1.75;direction:ltr;text-align:left;color:#16233a;max-height:44vh;overflow:auto;-webkit-overflow-scrolling:touch}
+.readinglabel{font-size:11.5px;font-weight:800;color:#7d1a2b;margin:0 0 6px;letter-spacing:.3px}
 .passage{background:#fff;border:1px solid var(--line);border-right:4px solid var(--gold);border-radius:12px;padding:12px;font-size:14.5px;line-height:1.85;direction:ltr;text-align:left;color:#16233a;margin-bottom:12px}
 .qtext{font-size:17px;line-height:1.9;direction:ltr;text-align:left;color:#2b1216;font-weight:600;margin:6px 0 14px}
 .qtext.ar{direction:rtl;text-align:right;font-weight:600}
@@ -4306,6 +4308,7 @@ function quizScreen(){
       </div>`;
   } else if(s.t==="mcq"){
     body = `
+      ${s.passage?`<div class="readinglabel">Read the text:</div><div class="readingbox" dir="ltr">${esc(s.passage)}</div>`:""}
       <div class="qtext">${esc(it.q)}</div>
       <div class="opts">
         ${it.opts.map((o,i)=>`<button class="opt ${String(val)===String(i)?"on":""} ${revealed&&Number(it.ans)===i?"right":""}" data-v="${i}"><span class="k">${"abcd"[i]||i}</span>${esc(o)}</button>`).join("")}
@@ -4319,6 +4322,7 @@ function quizScreen(){
       <div class="wordbox pool" style="margin-top:12px">${rest.map(x=>`<span class="chip" data-add="${x.i}">${esc(x.w)}</span>`).join("")}</div>`;
   } else if(s.t==="open"){
     body = `
+      ${s.passage?`<div class="readinglabel">Read the text:</div><div class="readingbox" dir="ltr">${esc(s.passage)}</div>`:""}
       <div class="qtext">${esc(it.q)}</div>
       <textarea class="copy" id="ans" placeholder="Write your answer here" spellcheck="false" dir="ltr">${esc(val||"")}</textarea>`;
   } else if(s.t==="para"){
